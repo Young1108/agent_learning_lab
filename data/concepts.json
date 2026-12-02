@@ -1,9 +1,473 @@
 {
-  "updatedAt": "2026-11-30T20:48:59.478Z",
-  "version": 84,
+  "updatedAt": "2026-12-02T05:23:50.203Z",
+  "version": 85,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
+    {
+      "id": "yheibl",
+      "title": "Advancing Claude for Financial Services",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+      "date": "2026-12-02",
+      "summary": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and skills for modeling, comp analysis, and earnings reports.",
+      "cover": "https://assets.claude.com/02d061feb40ae53b115e965059822cf079073cdd.png",
+      "tldr": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and…",
+      "maturity": "emerging",
+      "tags": [
+        "Skill"
+      ],
+      "addedAt": "2026-11-17T17:21:26.461Z"
+    },
+    {
+      "id": "1k9gbh8",
+      "title": "Introducing Claude Sonnet 5",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-sonnet-5",
+      "date": "2026-12-02",
+      "summary": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work.",
+      "cover": "https://assets.claude.com/0bbf8e479049df48b02c84d94c82dfa642a6ab13.jpg",
+      "tldr": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday profession…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-11-14T14:44:38.576Z"
+    },
+    {
+      "id": "w5hidc",
+      "title": "Introducing Claude Haiku 4.5",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+      "date": "2026-12-02",
+      "summary": "Claude Haiku 4.5, our latest small model, is available today to all users.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Claude Haiku 4.5, our latest small model, is available today to all users.",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:36.426Z"
+    },
+    {
+      "id": "u1i0fs",
+      "title": "Claude Opus 4.6",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "date": "2026-12-02",
+      "summary": "We're upgrading our smartest model. Across agentic coding, computer use, tool use, search, and finance, Opus 4.6 is an industry-leading model.",
+      "cover": "https://assets.claude.com/01d06528567e4bd22c3ddedc87f609ee5716a009.png",
+      "tldr": "We're upgrading our smartest model. Across agentic coding, computer use, tool use, search,…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent",
+        "Tool Use"
+      ],
+      "addedAt": "2026-12-02T05:22:36.792Z"
+    },
+    {
+      "id": "1rw4r0w",
+      "title": "Introducing Claude Opus 5",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-5",
+      "date": "2026-12-02",
+      "summary": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while delivering improvements in coding and professional work.",
+      "cover": "https://assets.claude.com/54b7ab1d2c2521f83ae5d2da5f9d99321c370d24.png",
+      "tldr": "Opus 5 is a step change improvement for the Opus tier powering long-running agents while d…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-02T05:22:37.147Z"
+    },
+    {
+      "id": "xyela8",
+      "title": "Introducing Claude Corps",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-corps",
+      "date": "2026-12-02",
+      "summary": "Claude Corps is a national fellowship for early-career people passionate about extending the benefits of AI to communities across America.",
+      "cover": "https://assets.claude.com/eb5d94573805e24cb381cd0676527cfada75c177.jpg",
+      "tldr": "Claude Corps is a national fellowship for early-career people passionate about extending t…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:37.506Z"
+    },
+    {
+      "id": "1q0qhv7",
+      "title": "Claude for Life Sciences",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-for-life-sciences",
+      "date": "2026-12-02",
+      "summary": "Discover how Claude accelerates life sciences research with new scientific connectors, skills, and improved performance for drug discovery and clinical work.",
+      "cover": "https://assets.claude.com/a8a565ac2f24d14b09511cc2d0a37dfb7405edde.png",
+      "tldr": "Discover how Claude accelerates life sciences research with new scientific connectors, ski…",
+      "maturity": "emerging",
+      "tags": [
+        "Skill"
+      ],
+      "addedAt": "2026-12-02T05:22:37.864Z"
+    },
+    {
+      "id": "1hjv0y9",
+      "title": "Introducing the Anthropic Cyber Mission",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "date": "2026-12-02",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "cover": "https://assets.claude.com/5758e6c92662c56f208525e00acb800c702c79b6.jpg",
+      "tldr": "Anthropic is an AI safety and research company that's working to build reliable, interpret…",
+      "maturity": "emerging",
+      "tags": [
+        "安全"
+      ],
+      "addedAt": "2026-12-02T05:22:38.223Z"
+    },
+    {
+      "id": "u1i0fr",
+      "title": "Introducing Claude Opus 4.5",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "date": "2026-12-02",
+      "summary": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic performance at lower pricing.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Claude Opus 4.5 is our new flagship model, with state-of-the-art coding and agentic perfor…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-02T05:22:38.572Z"
+    },
+    {
+      "id": "dtwnwj",
+      "title": "Introducing Claude Sonnet 4.5",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+      "date": "2026-12-02",
+      "summary": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building comp…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-02T05:22:38.929Z"
+    },
+    {
+      "id": "cr1e6e",
+      "title": "Advancing Claude in healthcare and the life sciences",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/healthcare-life-sciences",
+      "date": "2026-12-02",
+      "summary": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and connectors to CMS, Medidata, and ClinicalTrials.gov.",
+      "cover": "https://assets.claude.com/2245c8d44d57bbbd808ee21e2a14a250946d583b.png",
+      "tldr": "Claude for Healthcare brings HIPAA-ready infrastructure, plus new life sciences tools and…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:39.310Z"
+    },
+    {
+      "id": "1p6rc3r",
+      "title": "Agents for financial services",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/finance-agents",
+      "date": "2026-12-02",
+      "summary": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance.",
+      "cover": "https://assets.claude.com/7bff21b4c48f967ecfd7997f9353c2df7ee71d03.png",
+      "tldr": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent",
+        "MCP"
+      ],
+      "addedAt": "2026-12-02T05:22:39.686Z"
+    },
+    {
+      "id": "dtwnwk",
+      "title": "Introducing Sonnet 4.6",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+      "date": "2026-12-02",
+      "summary": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design.",
+      "cover": "https://assets.claude.com/f4841c6173e2029d78b72cdd69000a6bf8cb40a6.jpg",
+      "tldr": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, lon…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent",
+        "Skill",
+        "推理"
+      ],
+      "addedAt": "2026-12-02T05:22:40.784Z"
+    },
+    {
+      "id": "1kjsz1p",
+      "title": "Introducing Claude Design by Anthropic Labs",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "date": "2026-12-02",
+      "summary": "Claude Design lets you collaborate with Claude to create polished visual work like designs, prototypes, slides, and one-pagers.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Claude Design lets you collaborate with Claude to create polished visual work like designs…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:41.264Z"
+    },
+    {
+      "id": "u1i0fu",
+      "title": "Introducing Claude Opus 4.8",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-opus-4-8",
+      "date": "2026-12-02",
+      "summary": "Claude Opus 4.8 brings stronger performance across coding, agentic tasks, and professional work, and the consistency to handle long-running work.",
+      "cover": "https://assets.claude.com/527d12e5c1188be37d1ec282c0ffba1a3619ee3c.jpg",
+      "tldr": "Claude Opus 4.8 brings stronger performance across coding, agentic tasks, and professional…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-02T05:22:41.615Z"
+    },
+    {
+      "id": "sxt8ot",
+      "title": "DeepSeek API Upgrade",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news0725/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek API Upgrade",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:52.206Z"
+    },
+    {
+      "id": "sxtu4d",
+      "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news0802/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:52.527Z"
+    },
+    {
+      "id": "sxuh6h",
+      "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news0905/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:52.870Z"
+    },
+    {
+      "id": "sy978p",
+      "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news1120/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
+      "maturity": "emerging",
+      "tags": [
+        "推理"
+      ],
+      "addedAt": "2026-11-23T19:48:53.343Z"
+    },
+    {
+      "id": "sy9thj",
+      "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news1210/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:53.666Z"
+    },
+    {
+      "id": "sy9ude",
+      "title": "🚀 Introducing DeepSeek-V3",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news1226/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "🚀 Introducing DeepSeek-V3",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:54.530Z"
+    },
+    {
+      "id": "1tw2r4v",
+      "title": "Introducing DeepSeek App",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250115/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "Introducing DeepSeek App",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:54.790Z"
+    },
+    {
+      "id": "1tw2rr9",
+      "title": "DeepSeek-R1 Release",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250120/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-R1 Release",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:55.111Z"
+    },
+    {
+      "id": "1tw41um",
+      "title": "DeepSeek-V3-0324 Release",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250325/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-V3-0324 Release",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:55.433Z"
+    },
+    {
+      "id": "1tw5bw9",
+      "title": "DeepSeek-R1-0528 Release",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250528/",
+      "date": "2026-12-02",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-R1-0528 Release",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:55.752Z"
+    },
+    {
+      "id": "191b40f",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "date": "2026-12-01",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:31.823Z"
+    },
+    {
+      "id": "x4y45z",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "date": "2026-12-01",
+      "summary": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\"\"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\"\"}@property --card-draw-percent{inherits:fa…",
+      "tldr": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\"\"}@proper…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:47.980Z"
+    },
+    {
+      "id": "gu10cd",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "date": "2026-12-01",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "cover": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo",
+      "tldr": "New Scientific Literature customizations to turn papers into datasets and verified manuscr…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:22:47.980Z"
+    },
+    {
+      "id": "mwup3v",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "date": "2026-12-01",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-02T05:22:50.327Z"
+    },
+    {
+      "id": "k6t8pl",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "date": "2026-12-01",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
+      "maturity": "emerging",
+      "tags": [
+        "Harness"
+      ],
+      "addedAt": "2026-12-02T05:22:50.546Z"
+    },
+    {
+      "id": "1n4ixzf",
+      "title": "Ask Family Link makes managing parental controls easier",
+      "source": "Google Gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/families/ask-family-link-parental-controls/",
+      "date": "2026-12-01",
+      "summary": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailored guidance just by asking.",
+      "tldr": "Ask Family Link helps parents manage controls, understand kids’ screen time, and get tailo…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-02T05:23:50.196Z"
+    },
     {
       "id": "w4ctbe",
       "title": "Netomi unlocks the agentic web for the enterprise",
@@ -131,154 +595,18 @@
       "addedAt": "2026-11-30T20:48:03.743Z"
     },
     {
-      "id": "sxt8ot",
-      "title": "DeepSeek API Upgrade",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news0725/",
+      "id": "1w2ul3a",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
       "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek API Upgrade",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
       "maturity": "emerging",
       "tags": [
-        "前沿"
+        "开源"
       ],
-      "addedAt": "2026-11-23T19:48:52.206Z"
-    },
-    {
-      "id": "sxtu4d",
-      "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news0802/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:52.527Z"
-    },
-    {
-      "id": "sxuh6h",
-      "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news0905/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:52.870Z"
-    },
-    {
-      "id": "sy978p",
-      "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news1120/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
-      "maturity": "emerging",
-      "tags": [
-        "推理"
-      ],
-      "addedAt": "2026-11-23T19:48:53.343Z"
-    },
-    {
-      "id": "sy9thj",
-      "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news1210/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:53.666Z"
-    },
-    {
-      "id": "sy9ude",
-      "title": "🚀 Introducing DeepSeek-V3",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news1226/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "🚀 Introducing DeepSeek-V3",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:54.530Z"
-    },
-    {
-      "id": "1tw2r4v",
-      "title": "Introducing DeepSeek App",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250115/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "Introducing DeepSeek App",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:54.790Z"
-    },
-    {
-      "id": "1tw2rr9",
-      "title": "DeepSeek-R1 Release",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250120/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-R1 Release",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:55.111Z"
-    },
-    {
-      "id": "1tw41um",
-      "title": "DeepSeek-V3-0324 Release",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250325/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-V3-0324 Release",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:55.433Z"
-    },
-    {
-      "id": "1tw5bw9",
-      "title": "DeepSeek-R1-0528 Release",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250528/",
-      "date": "2026-11-30",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-R1-0528 Release",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:55.752Z"
+      "addedAt": "2026-12-02T05:22:50.801Z"
     },
     {
       "id": "ojs92d",
@@ -1459,34 +1787,6 @@
       "addedAt": "2026-11-23T19:48:47.835Z"
     },
     {
-      "id": "1lgvs0f",
-      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/robotrack",
-      "date": "2026-11-23",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:48.142Z"
-    },
-    {
-      "id": "lw5w44",
-      "title": "How to build and maintain an agentic evaluation",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/agentic-evals",
-      "date": "2026-11-23",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-23T19:48:48.360Z"
-    },
-    {
       "id": "vks4mz",
       "title": "Here are 4 things you didn’t know you could do with Gemini Canvas.",
       "source": "Google Gemini",
@@ -1513,6 +1813,34 @@
         "前沿"
       ],
       "addedAt": "2026-11-24T19:20:06.024Z"
+    },
+    {
+      "id": "1lgvs0f",
+      "title": "RoboTrack: Point tracking for real-world robotic manipulation",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/robotrack",
+      "date": "2026-11-23",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:48.142Z"
+    },
+    {
+      "id": "lw5w44",
+      "title": "How to build and maintain an agentic evaluation",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/agentic-evals",
+      "date": "2026-11-23",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-11-23T19:48:48.360Z"
     },
     {
       "id": "9gnl30",
@@ -1828,6 +2156,20 @@
       "addedAt": "2026-11-21T15:53:49.497Z"
     },
     {
+      "id": "sehell",
+      "title": "Get your year-end tasks done with new Connected Apps.",
+      "source": "Google Gemini",
+      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
+      "date": "2026-11-20",
+      "summary": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026.",
+      "tldr": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and h…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-21T15:55:39.273Z"
+    },
+    {
       "id": "1ydm0c",
       "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
       "source": "OpenAI",
@@ -1869,20 +2211,6 @@
         "Harness"
       ],
       "addedAt": "2026-11-20T16:41:26.779Z"
-    },
-    {
-      "id": "sehell",
-      "title": "Get your year-end tasks done with new Connected Apps.",
-      "source": "Google Gemini",
-      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-      "date": "2026-11-20",
-      "summary": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026.",
-      "tldr": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and h…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-21T15:55:39.273Z"
     },
     {
       "id": "js9olc",
@@ -2607,51 +2935,6 @@
       "addedAt": "2026-11-20T16:41:30.924Z"
     },
     {
-      "id": "ecfsed",
-      "title": "Anthropic prices initial public offering",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "date": "2026-11-18",
-      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "tldr": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-19T17:01:49.578Z"
-    },
-    {
-      "id": "12wfgj0",
-      "title": "Expanding the Cyber Verification Program",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
-      "date": "2026-11-18",
-      "summary": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
-      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "tldr": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which mak…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-19T17:01:49.952Z"
-    },
-    {
-      "id": "la8cdn",
-      "title": "Focus areas for The Anthropic Institute",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/anthropic-institute-agenda",
-      "date": "2026-11-18",
-      "summary": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.",
-      "cover": "https://assets.claude.com/65e5ea18e02e61436d9e953b53eefc19af3302b1.jpg",
-      "tldr": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab.…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-19T17:01:50.475Z"
-    },
-    {
       "id": "5flagh",
       "title": "Introducing Gemini 4 Neon",
       "source": "Google DeepMind",
@@ -2748,6 +3031,51 @@
         "世界模型"
       ],
       "addedAt": "2026-11-19T17:03:41.155Z"
+    },
+    {
+      "id": "ecfsed",
+      "title": "Anthropic prices initial public offering",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "date": "2026-11-18",
+      "summary": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Today Anthropic, PBC priced its initial public offering of its Class A common stock.",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-19T17:01:49.578Z"
+    },
+    {
+      "id": "12wfgj0",
+      "title": "Expanding the Cyber Verification Program",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "date": "2026-11-18",
+      "summary": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which makes advanced cyber capabilities and reduced blocking classifiers available to qualifying security professionals.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "We’re launching a new, expanded version of our Cyber Verification Program (CVP), which mak…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-19T17:01:49.952Z"
+    },
+    {
+      "id": "la8cdn",
+      "title": "Focus areas for The Anthropic Institute",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-institute-agenda",
+      "date": "2026-11-18",
+      "summary": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab. Here are the questions driving its agenda.",
+      "cover": "https://assets.claude.com/65e5ea18e02e61436d9e953b53eefc19af3302b1.jpg",
+      "tldr": "The Anthropic Institute investigates AI's impact on the world from within a frontier lab.…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-19T17:01:50.475Z"
     },
     {
       "id": "o8ftuj",
@@ -3202,21 +3530,6 @@
       "addedAt": "2026-11-19T17:02:22.533Z"
     },
     {
-      "id": "yheibl",
-      "title": "Advancing Claude for Financial Services",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
-      "date": "2026-11-17",
-      "summary": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and skills for modeling, comp analysis, and earnings reports.",
-      "cover": "https://assets.claude.com/02d061feb40ae53b115e965059822cf079073cdd.png",
-      "tldr": "Claude for Financial Services adds a native Excel plugin, real-time market connectors, and…",
-      "maturity": "emerging",
-      "tags": [
-        "Skill"
-      ],
-      "addedAt": "2026-11-17T17:21:26.461Z"
-    },
-    {
       "id": "mq0re8",
       "title": "Put Gemini to work for you",
       "source": "Google AI Blog",
@@ -3597,6 +3910,34 @@
       "addedAt": "2026-11-18T16:56:03.488Z"
     },
     {
+      "id": "1tdvgfv",
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "date": "2026-11-16",
+      "summary": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features.",
+      "tldr": "Plan holiday road trips, get route tips, find local appointments, and search your saved li…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-16T17:55:04.478Z"
+    },
+    {
+      "id": "zx0kzh",
+      "title": "Regional voices are rolling out in the Gemini app.",
+      "source": "Google Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
+      "date": "2026-11-16",
+      "summary": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today.",
+      "tldr": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect f…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-17T17:22:53.307Z"
+    },
+    {
       "id": "1aka6po",
       "title": "Anthropic commits $10 million to Canadian AI research",
       "source": "Anthropic",
@@ -3700,34 +4041,6 @@
         "前沿"
       ],
       "addedAt": "2026-11-17T17:21:28.797Z"
-    },
-    {
-      "id": "1tdvgfv",
-      "title": "New Ask Maps features to help with holiday travel and prep",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "date": "2026-11-16",
-      "summary": "Plan holiday road trips, get route tips, find local appointments, and search your saved lists with new Ask Maps features.",
-      "tldr": "Plan holiday road trips, get route tips, find local appointments, and search your saved li…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-16T17:55:04.478Z"
-    },
-    {
-      "id": "zx0kzh",
-      "title": "Regional voices are rolling out in the Gemini app.",
-      "source": "Google Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/regional-voices/",
-      "date": "2026-11-16",
-      "summary": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect for your app interactions. Pick your favorite voice today.",
-      "tldr": "Gemini now offers 66 regional voices on Android and iOS. Choose a natural, local dialect f…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-17T17:22:53.307Z"
     },
     {
       "id": "1vxvm6g",
@@ -4196,6 +4509,34 @@
       "addedAt": "2026-11-16T17:54:47.668Z"
     },
     {
+      "id": "6whsrd",
+      "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
+      "source": "Meta",
+      "url": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
+      "date": "2026-11-13",
+      "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon appeared fir…",
+      "tldr": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-14T14:44:51.174Z"
+    },
+    {
+      "id": "espthl",
+      "title": "Connect Google Wallet to Gemini for personal finance insights",
+      "source": "Google Gemini",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
+      "date": "2026-11-13",
+      "summary": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits.",
+      "tldr": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by th…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-14T14:46:21.787Z"
+    },
+    {
       "id": "hfd16m",
       "title": "Introducing Claude for Teachers",
       "source": "Anthropic",
@@ -4239,34 +4580,6 @@
         "前沿"
       ],
       "addedAt": "2026-11-14T14:44:33.293Z"
-    },
-    {
-      "id": "6whsrd",
-      "title": "Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon",
-      "source": "Meta",
-      "url": "https://engineering.fb.com/2026/11/13/android/cuttlefish-on-mac/",
-      "date": "2026-11-13",
-      "summary": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon. [...] Read More... The post Cuttlefish on Mac: Running Android’s Virtual Device Framework Natively on Apple Silicon appeared fir…",
-      "tldr": "How Meta's Reality Labs brought Cuttlefish and its QEMU backend to macOS and Apple silicon…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-14T14:44:51.174Z"
-    },
-    {
-      "id": "espthl",
-      "title": "Connect Google Wallet to Gemini for personal finance insights",
-      "source": "Google Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/google-wallet-gemini-app/",
-      "date": "2026-11-13",
-      "summary": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by their spending habits.",
-      "tldr": "All Gemini app users in the U.S. can connect Google Wallet to get responses informed by th…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-14T14:46:21.787Z"
     },
     {
       "id": "17hu88x",
@@ -4776,63 +5089,6 @@
       "addedAt": "2026-11-16T17:55:09.047Z"
     },
     {
-      "id": "1ihftt9",
-      "title": "Black-Box Uncertainty Quantification for Large Language Models via Ensemble-of-Ensembles",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.18453v1",
-      "date": "2026-11-13",
-      "summary": "Reliable use of large language models (LLMs) requires uncertainty estimates that separate ambiguity intrinsic to a prompt from genuine knowledge gaps. Bayesian and deep-ensemble methods deliver this aleatoric/epistemic d…",
-      "tldr": "Reliable use of large language models (LLMs) requires uncertainty estimates that separate…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-16T17:55:09.047Z"
-    },
-    {
-      "id": "1iheoad",
-      "title": "Between Obligations and Evidence: A Participatory Study of Translating the EU AI Act into Technical Requirements",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.18439v1",
-      "date": "2026-11-13",
-      "summary": "The EU AI Act imposes technical and organizational requirements for high-risk AI systems, but applying these requirements involves contextual choices about what to measure and what evidence supports a compliance claim. W…",
-      "tldr": "The EU AI Act imposes technical and organizational requirements for high-risk AI systems,…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-16T17:55:09.047Z"
-    },
-    {
-      "id": "1ihekkw",
-      "title": "Towards Explainable Sleep Stage Classification using Single-Channel Electroencephalogram",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.18434v1",
-      "date": "2026-11-13",
-      "summary": "Automated sleep staging has achieved strong bench- mark accuracy; however, clinical adoption remains limited due to a lack of interpretability. In this work, we fill the research gap by extending the SleepXAI sleep stagi…",
-      "tldr": "Automated sleep staging has achieved strong bench- mark accuracy; however, clinical adopti…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-16T17:55:09.047Z"
-    },
-    {
-      "id": "1k9gbh8",
-      "title": "Introducing Claude Sonnet 5",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/claude-sonnet-5",
-      "date": "2026-11-13",
-      "summary": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday professional work.",
-      "cover": "https://assets.claude.com/0bbf8e479049df48b02c84d94c82dfa642a6ab13.jpg",
-      "tldr": "Our most agentic Sonnet yet, with top-tier intelligence for coding and everyday profession…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-14T14:44:38.576Z"
-    },
-    {
       "id": "1hp9yhz",
       "title": "Introducing Gemini 4 Hydrogen",
       "source": "Google DeepMind",
@@ -4887,217 +5143,6 @@
         "Agent"
       ],
       "addedAt": "2026-11-13T15:55:52.100Z"
-    },
-    {
-      "id": "cobv4j",
-      "title": "Get quick answers from Gemini on any website.",
-      "source": "Google Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/research-with-gemini-in-chrome/",
-      "date": "2026-11-12",
-      "summary": "Get quick answers with Gemini in Chrome. Summarize articles, compare products, and explain complex topics directly in your side panel. Try it now.",
-      "tldr": "Get quick answers with Gemini in Chrome. Summarize articles, compare products, and explain…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:55:52.100Z"
-    },
-    {
-      "id": "qztobn",
-      "title": "The Definitive Fine-Tuning Guide for 3D Generation Models",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/3d-lora-finetuning",
-      "date": "2026-11-12",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-12T16:33:29.758Z"
-    },
-    {
-      "id": "ms6q8j",
-      "title": "LLMON: An LLM-Native Markup Language, now in Granite 4.1 3B and 8B",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ibm-granite/llmon-an-llm-native-markup-language-now-in-granite",
-      "date": "2026-11-12",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:19.841Z"
-    },
-    {
-      "id": "lseuu9",
-      "title": "Gilbert + Tobin rethinks the business of law with AI",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/gilbert-tobin-sam-nickless",
-      "date": "2026-11-12",
-      "summary": "",
-      "tldr": "Gilbert + Tobin rethinks the business of law with AI",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-11T15:50:09.157Z"
-    },
-    {
-      "id": "189wmbg",
-      "title": "Holiday Extras is rethinking what it can build with Codex",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "date": "2026-11-12",
-      "summary": "",
-      "tldr": "Holiday Extras is rethinking what it can build with Codex",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-12T16:33:06.005Z"
-    },
-    {
-      "id": "jtbytj",
-      "title": "Supporting research on AI and children’s safety",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/children-first-declaration",
-      "date": "2026-11-12",
-      "summary": "",
-      "tldr": "Supporting research on AI and children’s safety",
-      "maturity": "emerging",
-      "tags": [
-        "安全"
-      ],
-      "addedAt": "2026-11-12T16:33:06.266Z"
-    },
-    {
-      "id": "59ljd8",
-      "title": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/amplitude",
-      "date": "2026-11-12",
-      "summary": "",
-      "tldr": "How Amplitude ships product improvements in 1–2 days with OpenAI",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:04.293Z"
-    },
-    {
-      "id": "1euetvz",
-      "title": "Gondola doubles revenue as its team builds more with Codex",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/gondola",
-      "date": "2026-11-12",
-      "summary": "",
-      "tldr": "Gondola doubles revenue as its team builds more with Codex",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:04.508Z"
-    },
-    {
-      "id": "1hzt43y",
-      "title": "ArchSpace: Recording, Reviewing, and Referencing LLM Architecture Research",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17332v1",
-      "date": "2026-11-12",
-      "summary": "Model architecture shapes the scaling behavior, training efficiency, and inference cost of LLMs, making it a central focus of both industry and academia. In industry, teams such as those behind DeepSeek, Qwen, and Kimi r…",
-      "tldr": "Model architecture shapes the scaling behavior, training efficiency, and inference cost of…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:22.563Z"
-    },
-    {
-      "id": "1hzshv4",
-      "title": "AgentSSL: Can MLE Agents Leverage Unlabeled Data?",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17323v1",
-      "date": "2026-11-12",
-      "summary": "Applying machine learning systems to new domains introduces bottlenecks in both labeled data acquisition and manual pipeline engineering. While recent MLE agents show promise in automating pipeline design, they have been…",
-      "tldr": "Applying machine learning systems to new domains introduces bottlenecks in both labeled da…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-13T15:54:22.564Z"
-    },
-    {
-      "id": "1hzsfn1",
-      "title": "Learning When Diffusion Language Models Should Regenerate",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17320v1",
-      "date": "2026-11-12",
-      "summary": "Remasking allows diffusion language models to revisit generated text, but effective correction requires knowing when and what to revise. Our diagnosis on Sudoku reveals two gaps. Hidden states contain error information t…",
-      "tldr": "Remasking allows diffusion language models to revisit generated text, but effective correc…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:22.564Z"
-    },
-    {
-      "id": "1hzrx3o",
-      "title": "CoReMem: Cost-Internalizing Memory for Successive Coding Tasks with Prospective Valuation",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17316v1",
-      "date": "2026-11-12",
-      "summary": "Coding agents tackle successive tasks on an evolving repository, carrying forward edits and writing memory before the next task is known. Selecting memory for unknown next tasks requires balancing future usefulness again…",
-      "tldr": "Coding agents tackle successive tasks on an evolving repository, carrying forward edits an…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-13T15:54:22.564Z"
-    },
-    {
-      "id": "1hzrvma",
-      "title": "Linking Rapid Learning to Compositional Structure in Neural Networks: Evidence from Additive Analogies in Meta-Learned Parameter Spaces",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17314v1",
-      "date": "2026-11-12",
-      "summary": "Humans can learn rapidly from limited experience, while neural networks typically require extensive training. In this work, we investigate what properties of a neural network can enable it to learn rapidly. We study neur…",
-      "tldr": "Humans can learn rapidly from limited experience, while neural networks typically require…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:22.564Z"
-    },
-    {
-      "id": "1hzruvl",
-      "title": "Sketching Language Models for Context Attribution",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17313v1",
-      "date": "2026-11-12",
-      "summary": "Context attribution asks how removing parts of a prompt changes a language model's output. We study leave-one-out (LOO) attribution for a prompt of $n$ tokens and a fixed measurement function. Computing all LOO values di…",
-      "tldr": "Context attribution asks how removing parts of a prompt changes a language model's output.…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:22.564Z"
-    },
-    {
-      "id": "1hzrcc8",
-      "title": "Classical Energies Learn to Reason 1,000x Faster than Looped Models",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.17309v1",
-      "date": "2026-11-12",
-      "summary": "Looped models have emerged as a prominent paradigm for reasoning, with successes on simple reasoning puzzles such as Sudoku-Extreme and Maze-Unique. However, these models can be unstable, slow to train, and use many para…",
-      "tldr": "Looped models have emerged as a prominent paradigm for reasoning, with successes on simple…",
-      "maturity": "proposed",
-      "tags": [
-        "Loop",
-        "推理"
-      ],
-      "addedAt": "2026-11-13T15:54:22.564Z"
     },
     {
       "id": "ww1rk5",
@@ -5374,20 +5419,6 @@
       "addedAt": "2026-10-30T14:48:32.259Z"
     },
     {
-      "id": "rpnlck",
-      "title": "Gemini 4 Carbon: Our next frontier model",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "date": "2026-10-28",
-      "summary": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\"\"}@property --btn-bg-color{inherits:false;initial-value:transparent;syntax:\"\"}@property --card-draw-percent{inherits:fa…",
-      "tldr": "\"}@property --border-mask-color{inherits:false;initial-value:transparent;syntax:\"\"}@proper…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-10-29T14:56:02.906Z"
-    },
-    {
       "id": "16f1fls",
       "title": "Meta Andromeda: Powering the Next Generation of Ads Retrieval Through Model-System Co-Design",
       "source": "Meta",
@@ -5400,21 +5431,6 @@
         "前沿"
       ],
       "addedAt": "2026-10-29T14:56:12.874Z"
-    },
-    {
-      "id": "1uv02xt",
-      "title": "Genie 4: A new generation of world simulation",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
-      "date": "2026-10-27",
-      "summary": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "cover": "https://lh3.googleusercontent.com/i7iotPkcMbMubxRzAdriO5wsIsowROonBvjLNnmPbOaRgEb1k4LKTBqay5VrcPpZi0R4il_bYCCsPYQ0Gy_-XbAw66azAGEfE-E6_9Izz5apP0BMJVE=w528-h297-n-nu-rw-lo",
-      "tldr": "Genie 4: our new world model unlocking unprecedented realism in real-time simulation.",
-      "maturity": "emerging",
-      "tags": [
-        "世界模型"
-      ],
-      "addedAt": "2026-10-28T14:50:27.367Z"
     },
     {
       "id": "o1611w",
