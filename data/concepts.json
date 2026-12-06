@@ -1,15 +1,30 @@
 {
-  "updatedAt": "2026-12-05T16:48:50.938Z",
-  "version": 88,
+  "updatedAt": "2026-12-06T16:49:12.124Z",
+  "version": 89,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
+    {
+      "id": "1ahg97x",
+      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "date": "2026-12-06",
+      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by…",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-20T16:41:12.378Z"
+    },
     {
       "id": "sxt8ot",
       "title": "DeepSeek API Upgrade",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0725/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek API Upgrade",
@@ -24,7 +39,7 @@
       "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0802/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
@@ -39,7 +54,7 @@
       "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0905/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
@@ -54,7 +69,7 @@
       "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1120/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
@@ -69,7 +84,7 @@
       "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1210/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
@@ -84,7 +99,7 @@
       "title": "🚀 Introducing DeepSeek-V3",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1226/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 Introducing DeepSeek-V3",
@@ -99,7 +114,7 @@
       "title": "Introducing DeepSeek App",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250115/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "Introducing DeepSeek App",
@@ -114,7 +129,7 @@
       "title": "DeepSeek-R1 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250120/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-R1 Release",
@@ -129,7 +144,7 @@
       "title": "DeepSeek-V3-0324 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250325/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-V3-0324 Release",
@@ -144,7 +159,7 @@
       "title": "DeepSeek-R1-0528 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250528/",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-R1-0528 Release",
@@ -153,6 +168,36 @@
         "前沿"
       ],
       "addedAt": "2026-11-23T19:48:55.752Z"
+    },
+    {
+      "id": "azblcf",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "date": "2026-12-05",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "Graph"
+      ],
+      "addedAt": "2026-12-06T16:48:08.015Z"
+    },
+    {
+      "id": "ai8ms3",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "date": "2026-12-05",
+      "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Anthropic is an AI safety and research company that's working to build reliable, interpret…",
+      "maturity": "emerging",
+      "tags": [
+        "Graph",
+        "安全"
+      ],
+      "addedAt": "2026-12-06T16:48:12.517Z"
     },
     {
       "id": "p8tm85",
@@ -912,39 +957,6 @@
       "addedAt": "2026-12-02T05:22:39.310Z"
     },
     {
-      "id": "1p6rc3r",
-      "title": "Agents for financial services",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/finance-agents",
-      "date": "2026-12-02",
-      "summary": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance.",
-      "cover": "https://assets.claude.com/7bff21b4c48f967ecfd7997f9353c2df7ee71d03.png",
-      "tldr": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent",
-        "MCP"
-      ],
-      "addedAt": "2026-12-02T05:22:39.686Z"
-    },
-    {
-      "id": "dtwnwk",
-      "title": "Introducing Sonnet 4.6",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
-      "date": "2026-12-02",
-      "summary": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design.",
-      "cover": "https://assets.claude.com/f4841c6173e2029d78b72cdd69000a6bf8cb40a6.jpg",
-      "tldr": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, lon…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent",
-        "Skill",
-        "推理"
-      ],
-      "addedAt": "2026-12-02T05:22:40.784Z"
-    },
-    {
       "id": "1wk7kd4",
       "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
       "source": "Hugging Face",
@@ -1027,6 +1039,39 @@
         "前沿"
       ],
       "addedAt": "2026-12-03T09:49:06.757Z"
+    },
+    {
+      "id": "1p6rc3r",
+      "title": "Agents for financial services",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/finance-agents",
+      "date": "2026-12-02",
+      "summary": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an MCP app for financial services and insurance.",
+      "cover": "https://assets.claude.com/7bff21b4c48f967ecfd7997f9353c2df7ee71d03.png",
+      "tldr": "Ten new Cowork and Claude Code plugins, Microsoft 365 integrations, new connectors, and an…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent",
+        "MCP"
+      ],
+      "addedAt": "2026-12-02T05:22:39.686Z"
+    },
+    {
+      "id": "dtwnwk",
+      "title": "Introducing Sonnet 4.6",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+      "date": "2026-12-02",
+      "summary": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, long-reasoning, agent planning, knowledge work, and design.",
+      "cover": "https://assets.claude.com/f4841c6173e2029d78b72cdd69000a6bf8cb40a6.jpg",
+      "tldr": "Claude Sonnet 4.6 is a full upgrade of the model’s skills across coding, computer use, lon…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent",
+        "Skill",
+        "推理"
+      ],
+      "addedAt": "2026-12-02T05:22:40.784Z"
     },
     {
       "id": "1kjsz1p",
@@ -1471,20 +1516,6 @@
       "addedAt": "2026-11-30T20:47:44.246Z"
     },
     {
-      "id": "s1c43k",
-      "title": "People must remain in control of the future",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "date": "2026-11-30",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-30T20:47:44.613Z"
-    },
-    {
       "id": "13bkyav",
       "title": "How agents are reshaping software engineering",
       "source": "Google AI Blog",
@@ -1595,6 +1626,20 @@
         "前沿"
       ],
       "addedAt": "2026-11-30T20:48:59.473Z"
+    },
+    {
+      "id": "s1c43k",
+      "title": "People must remain in control of the future",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "date": "2026-11-30",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-30T20:47:44.613Z"
     },
     {
       "id": "1fp2qif",
@@ -3184,21 +3229,6 @@
         "前沿"
       ],
       "addedAt": "2026-11-21T15:53:49.736Z"
-    },
-    {
-      "id": "1ahg97x",
-      "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/ipo-close",
-      "date": "2026-11-20",
-      "summary": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate of 1,127,000,000 shares of its Class A common stock at a public offering price of $83.00 per share, including the full exercise by…",
-      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "tldr": "Today Anthropic, PBC announced the closing of its initial public offering of an aggregate…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-20T16:41:12.378Z"
     },
     {
       "id": "l004dj",
@@ -5127,34 +5157,6 @@
         "多模态"
       ],
       "addedAt": "2026-11-16T17:54:46.182Z"
-    },
-    {
-      "id": "3sq2ws",
-      "title": "Our first phase of embedded assessments",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "date": "2026-11-16",
-      "summary": "",
-      "tldr": "Our first phase of embedded assessments",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-16T17:54:46.453Z"
-    },
-    {
-      "id": "1c739vw",
-      "title": "Advancing computer-use agents for healthcare teams",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "date": "2026-11-16",
-      "summary": "",
-      "tldr": "Advancing computer-use agents for healthcare teams",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-16T17:54:46.676Z"
     },
     {
       "id": "6whsrd",
