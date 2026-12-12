@@ -1,9 +1,187 @@
 {
-  "updatedAt": "2026-12-11T01:04:04.060Z",
-  "version": 93,
+  "updatedAt": "2026-12-12T01:09:37.141Z",
+  "version": 94,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
+    {
+      "id": "sxt8ot",
+      "title": "DeepSeek API Upgrade",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news0725/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek API Upgrade",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:52.206Z"
+    },
+    {
+      "id": "sxtu4d",
+      "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news0802/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:52.527Z"
+    },
+    {
+      "id": "sxuh6h",
+      "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news0905/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:52.870Z"
+    },
+    {
+      "id": "sy978p",
+      "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news1120/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
+      "maturity": "emerging",
+      "tags": [
+        "推理"
+      ],
+      "addedAt": "2026-11-23T19:48:53.343Z"
+    },
+    {
+      "id": "sy9thj",
+      "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news1210/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:53.666Z"
+    },
+    {
+      "id": "sy9ude",
+      "title": "🚀 Introducing DeepSeek-V3",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news1226/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "🚀 Introducing DeepSeek-V3",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:54.530Z"
+    },
+    {
+      "id": "1tw2r4v",
+      "title": "Introducing DeepSeek App",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250115/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "Introducing DeepSeek App",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:54.790Z"
+    },
+    {
+      "id": "1tw2rr9",
+      "title": "DeepSeek-R1 Release",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250120/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-R1 Release",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:55.111Z"
+    },
+    {
+      "id": "1tw41um",
+      "title": "DeepSeek-V3-0324 Release",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250325/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-V3-0324 Release",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:55.433Z"
+    },
+    {
+      "id": "1tw5bw9",
+      "title": "DeepSeek-R1-0528 Release",
+      "source": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/news/news250528/",
+      "date": "2026-12-12",
+      "summary": "",
+      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
+      "tldr": "DeepSeek-R1-0528 Release",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-11-23T19:48:55.752Z"
+    },
+    {
+      "id": "9a6cmt",
+      "title": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "date": "2026-12-11",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:35.549Z"
+    },
+    {
+      "id": "178pwqw",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "date": "2026-12-11",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">Why OpenAIProductsSolutionsR…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:35.784Z"
+    },
     {
       "id": "evhamh",
       "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
@@ -20,154 +198,76 @@
       "addedAt": "2026-12-11T01:03:06.773Z"
     },
     {
-      "id": "sxt8ot",
-      "title": "DeepSeek API Upgrade",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news0725/",
+      "id": "ba2pu3",
+      "title": "Previewing the Model Hardware Standard",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
       "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek API Upgrade",
+      "summary": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared specification for AI agents to safely operate physical devices, to a first group of scientific research labs and advanced manufacture…",
+      "cover": "https://assets.claude.com/62522d8bdaf5e557d1717031f3392e2b0a94c305.jpg",
+      "tldr": "Anthropic is opening a research preview of the Model Hardware Standard (MHS), a shared spe…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-12T01:08:39.765Z"
+    },
+    {
+      "id": "1vtj5ce",
+      "title": "Easing power grid congestion",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "date": "2026-12-11",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "cover": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "tldr": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in millisecon…",
       "maturity": "emerging",
       "tags": [
         "前沿"
       ],
-      "addedAt": "2026-11-23T19:48:52.206Z"
+      "addedAt": "2026-12-12T01:08:50.072Z"
     },
     {
-      "id": "sxtu4d",
-      "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news0802/",
+      "id": "193wmuk",
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
       "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
       "maturity": "emerging",
       "tags": [
         "前沿"
       ],
-      "addedAt": "2026-11-23T19:48:52.527Z"
+      "addedAt": "2026-12-12T01:08:53.277Z"
     },
     {
-      "id": "sxuh6h",
-      "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news0905/",
+      "id": "a0we6x",
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/hf-s3ream",
       "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
       "maturity": "emerging",
       "tags": [
         "前沿"
       ],
-      "addedAt": "2026-11-23T19:48:52.870Z"
+      "addedAt": "2026-12-12T01:08:53.484Z"
     },
     {
-      "id": "sy978p",
-      "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news1120/",
+      "id": "48okq1",
+      "title": "14 of the top Nano Banana trends of 2026",
+      "source": "Google Gemini",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
       "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
-      "maturity": "emerging",
-      "tags": [
-        "推理"
-      ],
-      "addedAt": "2026-11-23T19:48:53.343Z"
-    },
-    {
-      "id": "sy9thj",
-      "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news1210/",
-      "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
+      "summary": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters.",
+      "tldr": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — li…",
       "maturity": "emerging",
       "tags": [
         "前沿"
       ],
-      "addedAt": "2026-11-23T19:48:53.666Z"
-    },
-    {
-      "id": "sy9ude",
-      "title": "🚀 Introducing DeepSeek-V3",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news1226/",
-      "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "🚀 Introducing DeepSeek-V3",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:54.530Z"
-    },
-    {
-      "id": "1tw2r4v",
-      "title": "Introducing DeepSeek App",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250115/",
-      "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "Introducing DeepSeek App",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:54.790Z"
-    },
-    {
-      "id": "1tw2rr9",
-      "title": "DeepSeek-R1 Release",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250120/",
-      "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-R1 Release",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:55.111Z"
-    },
-    {
-      "id": "1tw41um",
-      "title": "DeepSeek-V3-0324 Release",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250325/",
-      "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-V3-0324 Release",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:55.433Z"
-    },
-    {
-      "id": "1tw5bw9",
-      "title": "DeepSeek-R1-0528 Release",
-      "source": "DeepSeek",
-      "url": "https://api-docs.deepseek.com/news/news250528/",
-      "date": "2026-12-11",
-      "summary": "",
-      "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
-      "tldr": "DeepSeek-R1-0528 Release",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:55.752Z"
+      "addedAt": "2026-12-12T01:09:37.130Z"
     },
     {
       "id": "7pqjf7",
@@ -395,6 +495,290 @@
       "addedAt": "2026-12-11T01:03:21.756Z"
     },
     {
+      "id": "o3pu0j",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17347v1",
+      "date": "2026-12-10",
+      "summary": "Multimodal large language models (MLLMs) are now capable of leveraging external search tools for visual question answering. However, existing multimodal deep research systems still exhibit shallow multimodal reasoning. C…",
+      "tldr": "Multimodal large language models (MLLMs) are now capable of leveraging external search too…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "推理",
+        "评测",
+        "多模态"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3p6ab",
+      "title": "Agentic Video Motion Editing with Point Tracks",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17336v1",
+      "date": "2026-12-10",
+      "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while ke…",
+      "tldr": "Many video edits change what happens rather than how things look: a pass should reach anot…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3p428",
+      "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17333v1",
+      "date": "2026-12-10",
+      "summary": "AI systems are becoming increasingly capable of building their successors, turning recursive self-improvement (RSI) from an idea into a measurable capability. However, most existing benchmarks on RSI cover only limited s…",
+      "tldr": "AI systems are becoming increasingly capable of building their successors, turning recursi…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "评测"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3ojas",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17326v1",
+      "date": "2026-12-10",
+      "summary": "Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we model other humans' performance and behaviors, ultimately making information our survival currency. Cognitively,…",
+      "tldr": "Humans are fragile species, we evolved to survive in societies, working together, relying…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3ohte",
+      "title": "PhysHow: Grounding Procedural Knowledge into Physical Experience",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17324v1",
+      "date": "2026-12-10",
+      "summary": "Coding agents improve quickly because every software task can be checked by running its tests. Physical procedures, however, have no such check. Over 200,000 online guides tell a person to \"rinse the test tube,\" but not …",
+      "tldr": "Coding agents improve quickly because every software task can be checked by running its te…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3ogc0",
+      "title": "Multi-Objective Layout Optimization for Multi-Robot Coordination in Automated Warehouse",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17322v1",
+      "date": "2026-12-10",
+      "summary": "We study the problem of multi-objective layout optimization for automated warehouses, where hundreds to thousands of robots are coordinated to transport packages from one location to another. Previous works have attempte…",
+      "tldr": "We study the problem of multi-objective layout optimization for automated warehouses, wher…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3nyjc",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17319v1",
+      "date": "2026-12-10",
+      "summary": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been repo…",
+      "tldr": "On-policy self-distillation (OPSD) is a post-training technique in which a model teaches i…",
+      "maturity": "proposed",
+      "tags": [
+        "推理"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3ntch",
+      "title": "Learning Without Looking Back: Spherical Prototype Routing and Chebyshev Adaptation for Domain-Incremental Learning",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17312v1",
+      "date": "2026-12-10",
+      "summary": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastrophic forgetting or access to domain identities at inference. We propose ScePA, a rehearsal-free framework that integrates spherica…",
+      "tldr": "Domain-incremental learning (DIL) requires adapting to sequential domains without catastro…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o3n9bq",
+      "title": "Smoke on the AI Waters: Benevolent Intentions, Unintended Consequences. A Perspective on AI Alignment through Representational Shifts",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17306v1",
+      "date": "2026-12-10",
+      "summary": "AI alignment involves both making systems follow intended objectives and deciding whose intentions and values should guide them. Technical control and independent safety evaluation do not, by themselves, establish the le…",
+      "tldr": "AI alignment involves both making systems follow intended objectives and deciding whose in…",
+      "maturity": "proposed",
+      "tags": [
+        "安全"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o38lda",
+      "title": "ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17287v1",
+      "date": "2026-12-10",
+      "summary": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easil…",
+      "tldr": "Multilingual automatic speech recognition (ASR) models now cover a wide range of languages…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o38jvw",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17285v1",
+      "date": "2026-12-10",
+      "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, a…",
+      "tldr": "Image and video generators are increasingly tested as visual reasoners: given a problem as…",
+      "maturity": "proposed",
+      "tags": [
+        "推理"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o38j57",
+      "title": "Video and World Models Should Understand the Arrow of Time, but Can Secretly Cheat with Compression Artifacts Instead",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17284v1",
+      "date": "2026-12-10",
+      "summary": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural test of temporal understanding in video and world models. We revisit evaluations of AoT and reveal that asymmetric video codec arti…",
+      "tldr": "Telling whether a video plays forward or backward, the Arrow of Time (AoT), is a natural t…",
+      "maturity": "proposed",
+      "tags": [
+        "世界模型"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o37ydr",
+      "title": "DocTwin: A Paired, Factorized Dataset for Generative Document Forgery Detection",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17277v1",
+      "date": "2026-12-10",
+      "summary": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date or a name can be rewritten in the page's own font while every other pixel stays untouched. We argue that measuring forensics in t…",
+      "tldr": "Generative AI has turned document forgery from a craft into a commodity: an amount, a date…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o37txl",
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17271v1",
+      "date": "2026-12-10",
+      "summary": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on…",
+      "tldr": "The growing presence of AI agents in real-world applications is contrasted by their very l…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o378fg",
+      "title": "Learning Acoustic Scene Decomposition",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17263v1",
+      "date": "2026-12-10",
+      "summary": "We study the problem of decomposing a single audio recording into the latent factors that produced it: the dry audio of each source and the room impulse response (RIR) through which it reaches the listener. Existing meth…",
+      "tldr": "We study the problem of decomposing a single audio recording into the latent factors that…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o377or",
+      "title": "Combinatorial grammar without lexical conservation in the Voynich codex",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17262v1",
+      "date": "2026-12-10",
+      "summary": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains roughly 38,000 words written in an undeciphered script across botanical, astronomical, anatomical and recipe folios. Although fiv…",
+      "tldr": "The early-fifteenth-century Voynich manuscript (Yale University, Beinecke MS 408) contains…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o36no0",
+      "title": "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17256v1",
+      "date": "2026-12-10",
+      "summary": "Evaluating an LLM often involves sampling multiple responses to the same task. Because generations from the same task tend to be clustered, they should not be treated as independent experimental units. More generations r…",
+      "tldr": "Evaluating an LLM often involves sampling multiple responses to the same task. Because gen…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o36lfx",
+      "title": "Axiom@mReDDIT2026: A Cost-Sensitive Learning Approach to Multilingual Regret Detection and Domain Identification",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17253v1",
+      "date": "2026-12-10",
+      "summary": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC 2026 shared task. We model the problem as two decoupled sequence classification tasks utilizing language-specific foundational enc…",
+      "tldr": "This paper describes the Axiom team's system submission for Task 3 - mReDDIT at the HASOC…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o35wz0",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17241v1",
+      "date": "2026-12-10",
+      "summary": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate …",
+      "tldr": "We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and,…",
+      "maturity": "proposed",
+      "tags": [
+        "推理"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
+      "id": "o35c7k",
+      "title": "Finite Characterizability of $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ Ontologies",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.17234v1",
+      "date": "2026-12-10",
+      "summary": "We study finite characterizations of ontologies formulated in the description logics $\\mathcal{E\\mkern-2mu L}$ and $\\mathcal{E\\mkern-2mu LI}$ in terms of positive and negative examples. We consider examples in the form o…",
+      "tldr": "We study finite characterizations of ontologies formulated in the description logics $\\mat…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-12T01:08:56.186Z"
+    },
+    {
       "id": "5sp5w5",
       "title": "Oblivious HTTP (OHTTP): Raising the Bar for Privacy at Meta",
       "source": "Meta",
@@ -561,6 +945,34 @@
         "Agent"
       ],
       "addedAt": "2026-12-09T23:04:30.964Z"
+    },
+    {
+      "id": "loara4",
+      "title": "Battery Life Engineering for AI Glasses",
+      "source": "Meta",
+      "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
+      "date": "2026-12-09",
+      "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software…",
+      "tldr": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batt…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-09T23:04:34.505Z"
+    },
+    {
+      "id": "8kes7b",
+      "title": "7 ways to take the stress out of wedding planning with Gemini",
+      "source": "Google Gemini",
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+      "date": "2026-12-09",
+      "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart.",
+      "tldr": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, f…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-09T23:05:26.610Z"
     },
     {
       "id": "n69gaz",
@@ -843,34 +1255,6 @@
         "Graph"
       ],
       "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "loara4",
-      "title": "Battery Life Engineering for AI Glasses",
-      "source": "Meta",
-      "url": "https://engineering.fb.com/2026/12/09/production-engineering/battery-life-engineering-for-ai-glasses/",
-      "date": "2026-12-09",
-      "summary": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batteries for Meta’s AI Glasses. On this episode of the Meta Tech Podcast, Pascal is joined by Rey and Dmitrii to discuss the software…",
-      "tldr": "Our last episode delved into the hardware engineering that goes into the ultra-narrow batt…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.505Z"
-    },
-    {
-      "id": "8kes7b",
-      "title": "7 ways to take the stress out of wedding planning with Gemini",
-      "source": "Google Gemini",
-      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
-      "date": "2026-12-09",
-      "summary": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart.",
-      "tldr": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, f…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:05:26.610Z"
     },
     {
       "id": "1g47f4",
@@ -1753,20 +2137,6 @@
       "addedAt": "2026-12-04T16:38:45.765Z"
     },
     {
-      "id": "1btsjhs",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/qwen4",
-      "date": "2026-12-04",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-04T16:38:46.031Z"
-    },
-    {
       "id": "1ljfva",
       "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
       "source": "Meta",
@@ -1779,6 +2149,20 @@
         "前沿"
       ],
       "addedAt": "2026-12-05T16:48:06.083Z"
+    },
+    {
+      "id": "1btsjhs",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "source": "Hugging Face",
+      "url": "https://huggingface.co/blog/qwen4",
+      "date": "2026-12-04",
+      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
+      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-04T16:38:46.031Z"
     },
     {
       "id": "9ioq3x",
@@ -2063,34 +2447,6 @@
       "addedAt": "2026-12-07T21:23:09.421Z"
     },
     {
-      "id": "cegwju",
-      "title": "How we measure alignment",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "date": "2026-12-03",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-04T16:38:27.263Z"
-    },
-    {
-      "id": "2kp9m0",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "date": "2026-12-03",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">Why OpenAIProductsSolutionsR…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-04T16:38:27.574Z"
-    },
-    {
       "id": "1vb4pr8",
       "title": "Joint statement on transition to post-quantum cryptography",
       "source": "Anthropic",
@@ -2147,6 +2503,34 @@
         "前沿"
       ],
       "addedAt": "2026-12-04T16:38:45.398Z"
+    },
+    {
+      "id": "cegwju",
+      "title": "How we measure alignment",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "date": "2026-12-03",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-04T16:38:27.263Z"
+    },
+    {
+      "id": "2kp9m0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "source": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "date": "2026-12-03",
+      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">Why OpenAIProductsSolutionsR…",
+      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-04T16:38:27.574Z"
     },
     {
       "id": "8sthfc",
@@ -2607,21 +2991,6 @@
       "addedAt": "2026-12-02T05:22:38.572Z"
     },
     {
-      "id": "dtwnwj",
-      "title": "Introducing Claude Sonnet 4.5",
-      "source": "Anthropic",
-      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
-      "date": "2026-12-02",
-      "summary": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers.",
-      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
-      "tldr": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building comp…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-12-02T05:22:38.929Z"
-    },
-    {
       "id": "n6v6l",
       "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
       "source": "Meta",
@@ -2662,6 +3031,21 @@
         "前沿"
       ],
       "addedAt": "2026-12-03T09:49:06.757Z"
+    },
+    {
+      "id": "dtwnwj",
+      "title": "Introducing Claude Sonnet 4.5",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+      "date": "2026-12-02",
+      "summary": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building complex agents, and best model at using computers.",
+      "cover": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "tldr": "Claude Sonnet 4.5 is the best coding model in the world, strongest model for building comp…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-02T05:22:38.929Z"
     },
     {
       "id": "vl16tp",
@@ -4869,373 +5253,6 @@
       "addedAt": "2026-11-24T19:19:15.783Z"
     },
     {
-      "id": "9g4brp",
-      "title": "Serialization and the Character-System: Measuring Narrative Concentration in French Fiction (1800--1940)",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.31133v1",
-      "date": "2026-11-23",
-      "summary": "Every novel divides a finite quantity of narrative attention among its characters, and whether the shape of that division, between a narrative organized around a single figure and one spread across a crowd, has a history…",
-      "tldr": "Every novel divides a finite quantity of narrative attention among its characters, and whe…",
-      "maturity": "proposed",
-      "tags": [
-        "多模态"
-      ],
-      "addedAt": "2026-11-24T19:19:15.783Z"
-    },
-    {
-      "id": "9g4b10",
-      "title": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.31132v1",
-      "date": "2026-11-23",
-      "summary": "Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision. Resistance status also…",
-      "tldr": "Antimicrobial resistance in Escherichia coli is established in routine practice by culture…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-24T19:19:15.783Z"
-    },
-    {
-      "id": "9g3t8c",
-      "title": "FATCAT: Fault Injection Attacks Targeting Chip-level Alignment",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.31129v1",
-      "date": "2026-11-23",
-      "summary": "Model alignment is the primary safety and security mechanism for enforcing refusal of malicious prompts in modern foundation models; yet, existing adversarial evaluations implicitly assume underlying hardware integrity. …",
-      "tldr": "Model alignment is the primary safety and security mechanism for enforcing refusal of mali…",
-      "maturity": "proposed",
-      "tags": [
-        "安全"
-      ],
-      "addedAt": "2026-11-24T19:19:15.783Z"
-    },
-    {
-      "id": "9g34rf",
-      "title": "Self-Upgrading Embodied Agents",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.31117v1",
-      "date": "2026-11-23",
-      "summary": "An embodied agent built on a language model goes to work with the weights it was given and keeps them for life. To get better, it needs more training, or reflection, memory, search or prompts that cost every step and are…",
-      "tldr": "An embodied agent built on a language model goes to work with the weights it was given and…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-24T19:19:15.783Z"
-    },
-    {
-      "id": "9g33a1",
-      "title": "RUIBench: What Makes a Good Robot-Use Interface?",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.31115v1",
-      "date": "2026-11-23",
-      "summary": "Foundation models can reason about complex physical tasks, yet translating this intelligence into reliable robot execution remains challenging. We argue that a critical, often overlooked factor is the robot-use interface…",
-      "tldr": "Foundation models can reason about complex physical tasks, yet translating this intelligen…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-24T19:19:15.783Z"
-    },
-    {
-      "id": "9g31sn",
-      "title": "Attention Temperature Confounds Zero-Shot Context Extension",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.31113v1",
-      "date": "2026-11-23",
-      "summary": "A training-time attention change is usually judged for zero-shot context extension against a dense baseline beyond the training length at the default temperature, $τ= 1$. The outcome depends on how miscalibrated the base…",
-      "tldr": "A training-time attention change is usually judged for zero-shot context extension against…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-24T19:19:15.783Z"
-    },
-    {
-      "id": "1f47r48",
-      "title": "Perplexity and Intelligence",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "date": "2026-11-22",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:30.508Z"
-    },
-    {
-      "id": "sehell",
-      "title": "Get your year-end tasks done with new Connected Apps.",
-      "source": "Google Gemini",
-      "url": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-      "date": "2026-11-20",
-      "summary": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026.",
-      "tldr": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and h…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-21T15:55:39.273Z"
-    },
-    {
-      "id": "1unccea",
-      "title": "Combatting adversarial distillation",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "date": "2026-11-20",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-21T15:53:49.497Z"
-    },
-    {
-      "id": "1ydm0c",
-      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "date": "2026-11-20",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">Why OpenAIProductsSolutionsR…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-21T15:53:49.736Z"
-    },
-    {
-      "id": "l004dj",
-      "title": "Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/harness-adapters-at-scale",
-      "date": "2026-11-20",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "Harness"
-      ],
-      "addedAt": "2026-11-20T16:41:26.779Z"
-    },
-    {
-      "id": "js9olc",
-      "title": "Can AI help scientists identify promising drug candidates?",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/introducing-medchembench",
-      "date": "2026-11-20",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-21T15:53:50.020Z"
-    },
-    {
-      "id": "w8u0v6",
-      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/inkling2mini",
-      "date": "2026-11-20",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website Tasks HuggingChat Collections Languages Organizations Community Blog Posts Daily Papers Har…",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-21T15:54:08.495Z"
-    },
-    {
-      "id": "1wrldkh",
-      "title": "Optimal Linear Regression Without a Variance",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27983v1",
-      "date": "2026-11-20",
-      "summary": "We study high-probability linear regression in the infinite variance regime, wherecthe regression noise has only a finite conditional $α$-moment $ν$ for some unknown $α\\in(1,2)$, and the covariates may only have finite m…",
-      "tldr": "We study high-probability linear regression in the infinite variance regime, wherecthe reg…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrkqky",
-      "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27973v1",
-      "date": "2026-11-20",
-      "summary": "Deploying large language models (LLMs) in long-horizon and continual interactions requires maintaining reusable memory states for future inference, posing challenges for existing architectures. Standard Transformers accu…",
-      "tldr": "Deploying large language models (LLMs) in long-horizon and continual interactions requires…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrk3lf",
-      "title": "Non-penetrating World Models",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27963v1",
-      "date": "2026-11-20",
-      "summary": "We study a new problem of preventing object penetration in interactive video world models. To understand how existing models handle this, we introduce NoPeBench, a benchmark that evaluates how world models respond to phy…",
-      "tldr": "We study a new problem of preventing object penetration in interactive video world models.…",
-      "maturity": "proposed",
-      "tags": [
-        "世界模型",
-        "评测"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrk2uq",
-      "title": "Model Carving: Training Transformers That Optimize Their Own Topology",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27962v1",
-      "date": "2026-11-20",
-      "summary": "Machine learning has largely kept separate the choice of architecture and the process of training. A classic Transformer, for instance, trains a fixed set of attention and MLP sublayers at every layer, in the same order,…",
-      "tldr": "Machine learning has largely kept separate the choice of architecture and the process of t…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrhke0",
-      "title": "BioEmu2: Scalable Emulation of Biomolecular Dynamics",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27924v1",
-      "date": "2026-11-20",
-      "summary": "Despite major advances in structure prediction, modelling the motions and interactions that drive biomolecular function at scale remains a central challenge. We introduce BioEmu2, a generative model for atomically resolv…",
-      "tldr": "Despite major advances in structure prediction, modelling the motions and interactions tha…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrh13y",
-      "title": "SUAF: Spectral Universal Advantage Features for Zero-Shot Policy Improvement",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27919v1",
-      "date": "2026-11-20",
-      "summary": "Reward-independent representations enable reinforcement learning agents to reuse knowledge across tasks, but limited representation capacity raises three fundamental questions: what statistical dependence should these re…",
-      "tldr": "Reward-independent representations enable reinforcement learning agents to reuse knowledge…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrgy56",
-      "title": "StereoVLM: Binocular Vision-Language Models for Metric 3D Spatial Reasoning",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27915v1",
-      "date": "2026-11-20",
-      "summary": "Vision-language models (VLMs) exhibit strong semantic understanding but remain limited in their ability to reason about metric 3D space in the physical world. Existing VLMs typically infer 3D scene structure from one or …",
-      "tldr": "Vision-language models (VLMs) exhibit strong semantic understanding but remain limited in…",
-      "maturity": "proposed",
-      "tags": [
-        "推理",
-        "多模态"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrgwns",
-      "title": "Star Panoptic Quality: Selectively Evaluating Split and Merged Instances",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27913v1",
-      "date": "2026-11-20",
-      "summary": "Detecting individual instances is crucial for many segmentation problems. However, expert instance annotations are often unavailable, so instances are approximated heuristically (e.g., as connected components of semantic…",
-      "tldr": "Detecting individual instances is crucial for many segmentation problems. However, expert…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrgv6e",
-      "title": "Functional Depth Is Learned: Isolating the Computation That Layers Produce Only Together",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27911v1",
-      "date": "2026-11-20",
-      "summary": "Transformer performance scales with depth, but layer count merely counts the opportunities for sequential computation: layers could still behave as nearly independent refinements that barely depend on one another. We stu…",
-      "tldr": "Transformer performance scales with depth, but layer count merely counts the opportunities…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wrgufp",
-      "title": "Decision Columns as an Index: Interpretable Embeddings for Explainable Entity Matching and Search",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27910v1",
-      "date": "2026-11-20",
-      "summary": "Business data systems must determine whether records refer to the same entity and retrieve records satisfying requests whose decisive properties are implicit. As agents act on these records, both tasks require auditable …",
-      "tldr": "Business data systems must determine whether records refer to the same entity and retrieve…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wr2cet",
-      "title": "The Dual-Tier Sentiment Framework: Scalable Multimodal UX Attribution in Web Search",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27899v1",
-      "date": "2026-11-20",
-      "summary": "Sustaining user experience (UX) quality in large-scale web search requires scalable evaluation. Traditional surveys are slow and bottleneck rapid A/B testing, while automated metrics often lack the granularity to diagnos…",
-      "tldr": "Sustaining user experience (UX) quality in large-scale web search requires scalable evalua…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wr29g1",
-      "title": "TEA-Bench-BR: Can Coding Agents Turn a Branching Clinical Specification into Correct Code?",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27895v1",
-      "date": "2026-11-20",
-      "summary": "Coding agents increasingly implement rules written by domain experts, and bugs in such code are silent: it runs and returns a plausible answer. We introduce TEA-Bench-BR, a benchmark built on the Brazilian pathway for ea…",
-      "tldr": "Coding agents increasingly implement rules written by domain experts, and bugs in such cod…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent",
-        "评测"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
-      "id": "1wr26h9",
-      "title": "Speculative Decoding Is Less Speculative Than You Think",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2611.27891v1",
-      "date": "2026-11-20",
-      "summary": "Speculative decoding accelerates language-model inference by preparing candidate continuations before the target model generates them. Its efficiency depends on how well limited drafting computation anticipates the path …",
-      "tldr": "Speculative decoding accelerates language-model inference by preparing candidate continuat…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-23T19:48:51.300Z"
-    },
-    {
       "id": "5flagh",
       "title": "Introducing Gemini 4 Neon",
       "source": "Google DeepMind",
@@ -5390,21 +5407,6 @@
         "Agent"
       ],
       "addedAt": "2026-11-10T16:04:48.883Z"
-    },
-    {
-      "id": "145yv02",
-      "title": "Opening the datasets behind our AI weather models",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "date": "2026-11-10",
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "cover": "https://lh3.googleusercontent.com/ggsqfaBnOayx-i7z9Kj8AeZruz8BSo0N7tsnqwH8Z3REnHcDKBt-QSA3DR4UUM8lcwklWihSARoEN2AyQFhoRFGFlk2-0-xGuKt_rtGoFwpJg8LHVQ=w528-h297-n-nu-rw-lo",
-      "tldr": "Foundational precipitation and geostationary satellite datasets to observe the planet clea…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-13T15:54:18.270Z"
     },
     {
       "id": "1lbxceb",
