@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T15:30:26.582Z",
-  "version": 103,
+  "updatedAt": "2026-12-24T15:25:47.998Z",
+  "version": 104,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
@@ -9,7 +9,7 @@
       "title": "DeepSeek API Upgrade",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0725/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek API Upgrade",
@@ -24,7 +24,7 @@
       "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0802/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
@@ -39,7 +39,7 @@
       "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0905/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
@@ -54,7 +54,7 @@
       "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1120/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
@@ -69,7 +69,7 @@
       "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1210/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
@@ -84,7 +84,7 @@
       "title": "🚀 Introducing DeepSeek-V3",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1226/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 Introducing DeepSeek-V3",
@@ -99,7 +99,7 @@
       "title": "Introducing DeepSeek App",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250115/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "Introducing DeepSeek App",
@@ -114,7 +114,7 @@
       "title": "DeepSeek-R1 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250120/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-R1 Release",
@@ -129,7 +129,7 @@
       "title": "DeepSeek-V3-0324 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250325/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-V3-0324 Release",
@@ -144,7 +144,7 @@
       "title": "DeepSeek-R1-0528 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250528/",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-R1-0528 Release",
@@ -153,6 +153,320 @@
         "前沿"
       ],
       "addedAt": "2026-11-23T19:48:55.752Z"
+    },
+    {
+      "id": "11u83qg",
+      "title": "Animating worlds",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/animating-worlds",
+      "date": "2026-12-23",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations. ]]>",
+      "tldr": "A deeper preview of how artists can use AI to create and refine fully editable animations.…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:33.332Z"
+    },
+    {
+      "id": "124azm4",
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "date": "2026-12-23",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control. ]]>",
+      "tldr": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and exp…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-24T15:24:33.332Z"
+    },
+    {
+      "id": "1igu52v",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39769v1",
+      "date": "2026-12-23",
+      "summary": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still…",
+      "tldr": "Classic psychology experiments are increasingly used to study language-model agents, but a…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igu4c6",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39768v1",
+      "date": "2026-12-23",
+      "summary": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, …",
+      "tldr": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igu2us",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39766v1",
+      "date": "2026-12-23",
+      "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference we…",
+      "tldr": "Can AI agents rebuild a website simply by interacting with it?",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "评测"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igtedv",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39754v1",
+      "date": "2026-12-23",
+      "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refu…",
+      "tldr": "Web agents now book, buy, and post for users on real websites, but doing everything a user…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "评测"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igsv3t",
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39749v1",
+      "date": "2026-12-23",
+      "summary": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a …",
+      "tldr": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbita…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igsrec",
+      "title": "Belief in Hand: Purely Tactile Object Reorientation from Unknown Initial Poses",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39744v1",
+      "date": "2026-12-23",
+      "summary": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic hand manipulates an object to a desired goal pose using only joint position and torque measurements, without vision. Unlike prior …",
+      "tldr": "We study purely tactile, goal-conditioned in-hand reorientation: a multi-fingered robotic…",
+      "maturity": "proposed",
+      "tags": [
+        "多模态"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igsp69",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39741v1",
+      "date": "2026-12-23",
+      "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning a…",
+      "tldr": "Model merging provides a practical way to combine multiple experts into a single model wit…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igs84a",
+      "title": "The Harness: One Agent Harness for Anything that Acts",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39739v1",
+      "date": "2026-12-23",
+      "summary": "Agents that act from pixels, whether they move a robot arm or operate desktop applications, are usually built around one model in one role: a trained action model maps observations to actions, or a foundation model is as…",
+      "tldr": "Agents that act from pixels, whether they move a robot arm or operate desktop applications…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "Harness"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igrgol",
+      "title": "Marlin: Recurrent KV Memory for Looped Language Models",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39723v1",
+      "date": "2026-12-23",
+      "summary": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0.0% accuracy on unseen zero-leakage two-hop queries without chain-of-thought (CoT). This failure stems from two bottlenecks. Hidde…",
+      "tldr": "Pretrained looped language models reuse shared Transformer blocks per token, but achieve 0…",
+      "maturity": "proposed",
+      "tags": [
+        "Loop"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igqaf0",
+      "title": "Auditing language models trained to deny their behaviors: What statement likelihoods reveal",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39708v1",
+      "date": "2026-12-23",
+      "summary": "Developers and auditors need to detect behaviors that language models were trained to deny. Current auditing techniques typically require either prompting the model to generate revealing text or accessing its internal ac…",
+      "tldr": "Developers and auditors need to detect behaviors that language models were trained to deny…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igq6pj",
+      "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39703v1",
+      "date": "2026-12-23",
+      "summary": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented i…",
+      "tldr": "Reinforcement learning (RL) with execution feedback has improved coding agents on public b…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "评测"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igq5yu",
+      "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39702v1",
+      "date": "2026-12-23",
+      "summary": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research pa…",
+      "tldr": "How capable are language models at research?",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igc9g3",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39699v1",
+      "date": "2026-12-23",
+      "summary": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks t…",
+      "tldr": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igc2ru",
+      "title": "Session Master Kit: Running a Long-Lived Autonomous Loop",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39690v1",
+      "date": "2026-12-23",
+      "summary": "Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper pres…",
+      "tldr": "Coding agents based on large language models (LLMs) can work for hours, but a session ends…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "Loop"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igbh9p",
+      "title": "The Hidden Cost of Telling a Retrieval-Augmented Model Its Own Answer",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39682v1",
+      "date": "2026-12-23",
+      "summary": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent defences resist this by drawing on what the model knows without retrieval, most simply by stating its closed-book answer in the pro…",
+      "tldr": "Retrieval-augmented models can be steered to a wrong answer by poisoned passages. Recent d…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igax8y",
+      "title": "Learning Efficient Linguistic Protocols for Agent Communication",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39676v1",
+      "date": "2026-12-23",
+      "summary": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring substantial computational overhead. Yet shorter messages can impose greater reasoning demands on their recipients, and messages o…",
+      "tldr": "Large language model (LLM) agents often exchange verbose and redundant messages, incurring…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "推理"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1igabqt",
+      "title": "WSDM Cup: Writing Agents for Community Notes",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39668v1",
+      "date": "2026-12-23",
+      "summary": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annotate misleading information without relying on centralized editorial control. Following launch on X, platforms including Facebook, I…",
+      "tldr": "Community Notes is a crowd-sourced fact-checking system that allows contributors to annota…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1iga8s1",
+      "title": "Accuracy Is Stable, Answers Are Not: Characterizing and Harnessing LLM Answer (In)stability",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39664v1",
+      "date": "2026-12-23",
+      "summary": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding an LLM can return different answers to the same question, even with the prompt and decoding configuration held fixed. We study this…",
+      "tldr": "LLMs are commonly evaluated using a single accuracy score, yet under non-greedy decoding a…",
+      "maturity": "proposed",
+      "tags": [
+        "Harness"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1iga5t9",
+      "title": "Interpretable Speaker Verification via a Structured Speaker World Model",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39660v1",
+      "date": "2026-12-23",
+      "summary": "Speaker verification (SV) typically compresses an utterance into a discriminative embedding, providing limited access to the speech factors and temporal structure underlying the representation. We instead formulate SV th…",
+      "tldr": "Speaker verification (SV) typically compresses an utterance into a discriminative embeddin…",
+      "maturity": "proposed",
+      "tags": [
+        "世界模型"
+      ],
+      "addedAt": "2026-12-24T15:24:51.795Z"
+    },
+    {
+      "id": "1ig9ora",
+      "title": "Seeing Behind the Frames: Amortized Scene Completion from Sparse Posed Views with Depth-Distilled, Geometry-Prior Attention",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.39658v1",
+      "date": "2026-12-23",
+      "summary": "A few photos of a room show only part of it, yet people readily guess what lies behind the sofa. Recent 3D foundation models rebuild the visible part of a scene well, but their training never asks about the rest. We stud…",
+      "tldr": "A few photos of a room show only part of it, yet people readily guess what lies behind the…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-24T15:24:51.796Z"
     },
     {
       "id": "1rnnte5",
@@ -225,6 +539,20 @@
         "Agent"
       ],
       "addedAt": "2026-12-22T15:32:30.523Z"
+    },
+    {
+      "id": "1xxp3ed",
+      "title": "How we got Gemini back to the frontier",
+      "source": "Google Gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "date": "2026-12-22",
+      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "tldr": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and t…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-23T15:30:26.572Z"
     },
     {
       "id": "1hiowd4",
@@ -515,20 +843,6 @@
         "评测"
       ],
       "addedAt": "2026-12-23T15:29:37.288Z"
-    },
-    {
-      "id": "1xxp3ed",
-      "title": "How we got Gemini back to the frontier",
-      "source": "Google Gemini",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "date": "2026-12-22",
-      "summary": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
-      "tldr": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and t…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-12-23T15:30:26.572Z"
     },
     {
       "id": "1g4b54r",
@@ -1042,34 +1356,6 @@
       "addedAt": "2026-12-19T13:50:06.327Z"
     },
     {
-      "id": "1rtv6qh",
-      "title": "Market beyond your means",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "date": "2026-12-18",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. ]]>",
-      "tldr": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails,…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-19T13:50:06.327Z"
-    },
-    {
-      "id": "1t07z6i",
-      "title": "From better models to faster inference with Etched",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "date": "2026-12-18",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling. ]]>",
-      "tldr": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a K…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-19T13:50:06.327Z"
-    },
-    {
       "id": "nfmgle",
       "title": "Disrupting a deceptive recruitment operation",
       "source": "Anthropic",
@@ -1141,6 +1427,34 @@
         "Agent"
       ],
       "addedAt": "2026-12-19T13:51:27.006Z"
+    },
+    {
+      "id": "1rtv6qh",
+      "title": "Market beyond your means",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "date": "2026-12-18",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin. ]]>",
+      "tldr": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails,…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-19T13:50:06.327Z"
+    },
+    {
+      "id": "1t07z6i",
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "date": "2026-12-18",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling. ]]>",
+      "tldr": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a K…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-19T13:50:06.327Z"
     },
     {
       "id": "1em8mm1",
@@ -4889,233 +5203,6 @@
       "addedAt": "2026-12-09T23:04:34.411Z"
     },
     {
-      "id": "m9806w",
-      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13667v1",
-      "date": "2026-12-08",
-      "summary": "Does a language model contain a representation of the correct answer to a causal question even when it does not give that answer? Studies have shown that the hidden states of a model encode information that the model doe…",
-      "tldr": "Does a language model contain a representation of the correct answer to a causal question…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m97dy2",
-      "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13658v1",
-      "date": "2026-12-08",
-      "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances i…",
-      "tldr": "Coordinated communication between cortical regions relies on white matter (WM) structural…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m96oqg",
-      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13645v1",
-      "date": "2026-12-08",
-      "summary": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furt…",
-      "tldr": "Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their inte…",
-      "maturity": "proposed",
-      "tags": [
-        "多模态"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m9638b",
-      "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13637v1",
-      "date": "2026-12-08",
-      "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plaus…",
-      "tldr": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outp…",
-      "maturity": "proposed",
-      "tags": [
-        "推理",
-        "评测"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m96108",
-      "title": "Noise Schedule Tuning for Flow Matching",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13634v1",
-      "date": "2026-12-08",
-      "summary": "Flow matching is a major framework for generative modeling in AI, where the goal is to generate new data samples from the same distribution as training data. At a high level, flow matching generates data by transforming …",
-      "tldr": "Flow matching is a major framework for generative modeling in AI, where the goal is to gen…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m9609j",
-      "title": "Safe Deployment-Time Learning from Untrusted Users",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13633v1",
-      "date": "2026-12-08",
-      "summary": "An agent learning after deployment must get labels for novel classes from users. A practical pipeline, which we call DTL, checks each label against a vision-language model (VLM) and the agent's classifier, and asks a lar…",
-      "tldr": "An agent learning after deployment must get labels for novel classes from users. A practic…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent",
-        "多模态"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m95da0",
-      "title": "The Mismeasure of Toxicity: Most Published Scores Cannot Be Identified, Reproduced, or Validated",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13623v1",
-      "date": "2026-12-08",
-      "summary": "Researchers increasingly use automated toxicity scores from Perspective API, moderation endpoints, guard models, open classifiers, and LLM judges to evaluate language models and measure harmful speech. Each score depends…",
-      "tldr": "Researchers increasingly use automated toxicity scores from Perspective API, moderation en…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m94r16",
-      "title": "Heimdal: A PII Masking Model That Outperforms OpenAI's Privacy Filter and GLiNER2",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13614v1",
-      "date": "2026-12-08",
-      "summary": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reaches any LLM, and puts the real values back in the answer, in 25 European languages. On REDACT, a third-party benchmark, in its 13 E…",
-      "tldr": "We present Bineric Heimdal, a model that masks personal data (PII) in text before it reach…",
-      "maturity": "proposed",
-      "tags": [
-        "评测"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8pj1z",
-      "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13589v1",
-      "date": "2026-12-08",
-      "summary": "Diffusion large language models (dLLMs) generate answers through iterative denoising, where an incorrect answer along one trajectory does not necessarily preclude a correct answer along another. A phrase-level reachabili…",
-      "tldr": "Diffusion large language models (dLLMs) generate answers through iterative denoising, wher…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8phkl",
-      "title": "Reference-Free Skill-Based Self-Evolution for Professional Work",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13587v1",
-      "date": "2026-12-08",
-      "summary": "Skill-based self-evolution offers a promising way for agents to learn from their experience, but existing methods largely rely on external verifiers to identify successful and failed trajectories. This assumption breaks …",
-      "tldr": "Skill-based self-evolution offers a promising way for agents to learn from their experienc…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent",
-        "Skill"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8ot3o",
-      "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13575v1",
-      "date": "2026-12-08",
-      "summary": "The number of parameters an LLM can hold is limited by the memory capacity of the accelerators it runs on. Structures that allow parameters to be off-loaded from accelerator memory are thus valuable and have been extensi…",
-      "tldr": "The number of parameters an LLM can hold is limited by the memory capacity of the accelera…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8o645",
-      "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13565v1",
-      "date": "2026-12-08",
-      "summary": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifica…",
-      "tldr": "We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8ngwj",
-      "title": "Training Language Models to Orchestrate Their Own Exploration",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13552v1",
-      "date": "2026-12-08",
-      "summary": "LLMs have become increasingly capable of solving difficult problems, with much of this progress driven by scaling test-time compute through chain-of-thought (CoT) reasoning. However, we find that as generated CoT grows l…",
-      "tldr": "LLMs have become increasingly capable of solving difficult problems, with much of this pro…",
-      "maturity": "proposed",
-      "tags": [
-        "推理"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8mxmh",
-      "title": "NeuralSkeleton: Generative Skeleton Prediction for Heuristic Rectilinear Steiner Minimum Arborescence Construction",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13547v1",
-      "date": "2026-12-08",
-      "summary": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern chip design flow. Exact RSMA methods suffer from prohibitive runtime, while heuristic RSMA methods are prone to falling into local…",
-      "tldr": "The construction of Rectilinear Steiner Minimum Arborescence (RSMA) is critical in modern…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8mvee",
-      "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13544v1",
-      "date": "2026-12-08",
-      "summary": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger…",
-      "tldr": "On-policy distillation (OPD) is a crucial part of modern language model post-training, all…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m8munp",
-      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13543v1",
-      "date": "2026-12-08",
-      "summary": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) audio in large audio-language models (LALMs). Existing studies primarily evaluate audio understanding through task accuracy or exam…",
-      "tldr": "This paper investigates the uneven utilization of speech and nonspeech (sound and music) a…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.412Z"
-    },
-    {
       "id": "1cu9fqa",
       "title": "Meta Is Contributing Velox to the Linux Foundation",
       "source": "Meta",
@@ -5142,90 +5229,6 @@
         "Agent"
       ],
       "addedAt": "2026-12-07T21:23:09.588Z"
-    },
-    {
-      "id": "109g7fe",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "date": "2026-12-07",
-      "summary": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "tldr": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registrati…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-07T21:23:06.103Z"
-    },
-    {
-      "id": "8k6x1i",
-      "title": "Harness Adapters for All, Now!",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "date": "2026-12-07",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "Harness"
-      ],
-      "addedAt": "2026-12-07T21:23:06.417Z"
-    },
-    {
-      "id": "lblcbj",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.11716v1",
-      "date": "2026-12-07",
-      "summary": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping.…",
-      "tldr": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:45.584Z"
-    },
-    {
-      "id": "lbld28",
-      "title": "PointSplatV2: Query-Based Feed-Forward 4D Gaussian Reconstruction",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.11717v1",
-      "date": "2026-12-07",
-      "summary": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive applications, requiring 4D representations that render stably from free viewpoints. Existing feed-forward methods rapidly reconst…",
-      "tldr": "On-the-fly dynamic reconstruction is crucial for real-time spatial computing and immersive…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:45.584Z"
-    },
-    {
-      "id": "lbl8m2",
-      "title": "Action Decision Models for Computer Use",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.11711v1",
-      "date": "2026-12-07",
-      "summary": "Choosing a plausible action does not guarantee progress toward a computer-use task. We introduce Action Decision Models (ADMs), which learn action preferences reusable for both test-time scaling and actor improvement. A …",
-      "tldr": "Choosing a plausible action does not guarantee progress toward a computer-use task. We int…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:45.584Z"
-    },
-    {
-      "id": "lbl7vd",
-      "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.11710v1",
-      "date": "2026-12-07",
-      "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visu…",
-      "tldr": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclea…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:45.584Z"
     },
     {
       "id": "1ahg97x",
