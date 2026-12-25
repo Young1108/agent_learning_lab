@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T15:25:47.998Z",
-  "version": 104,
+  "updatedAt": "2026-12-25T15:28:47.161Z",
+  "version": 105,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
@@ -9,7 +9,7 @@
       "title": "DeepSeek API Upgrade",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0725/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek API Upgrade",
@@ -24,7 +24,7 @@
       "title": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of magnitude",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0802/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek API introduces Context Caching on Disk, cutting prices by an order of m…",
@@ -39,7 +39,7 @@
       "title": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news0905/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-V2.5: A New Open-Source Model Combining General and Coding Capabilities",
@@ -54,7 +54,7 @@
       "title": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power!",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1120/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 DeepSeek-R1-Lite-Preview is now live: unleashing supercharged reasoning power…",
@@ -69,7 +69,7 @@
       "title": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1210/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 DeepSeek V2.5: The Grand Finale 🎉",
@@ -84,7 +84,7 @@
       "title": "🚀 Introducing DeepSeek-V3",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news1226/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "🚀 Introducing DeepSeek-V3",
@@ -99,7 +99,7 @@
       "title": "Introducing DeepSeek App",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250115/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "Introducing DeepSeek App",
@@ -114,7 +114,7 @@
       "title": "DeepSeek-R1 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250120/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-R1 Release",
@@ -129,7 +129,7 @@
       "title": "DeepSeek-V3-0324 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250325/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-V3-0324 Release",
@@ -144,7 +144,7 @@
       "title": "DeepSeek-R1-0528 Release",
       "source": "DeepSeek",
       "url": "https://api-docs.deepseek.com/news/news250528/",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "summary": "",
       "cover": "https://api-docs.deepseek.com/img/deepseek-social-card.jpeg",
       "tldr": "DeepSeek-R1-0528 Release",
@@ -153,6 +153,295 @@
         "前沿"
       ],
       "addedAt": "2026-11-23T19:48:55.752Z"
+    },
+    {
+      "id": "1tb7cey",
+      "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41455v1",
+      "date": "2026-12-24",
+      "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to control how a world is …",
+      "tldr": "Autoregressive world models turn a single reference image into an explorable environment,…",
+      "maturity": "proposed",
+      "tags": [
+        "世界模型"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb7bo9",
+      "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41454v1",
+      "date": "2026-12-24",
+      "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on…",
+      "tldr": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) us…",
+      "maturity": "proposed",
+      "tags": [
+        "多模态"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb78ph",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41450v1",
+      "date": "2026-12-24",
+      "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedb…",
+      "tldr": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "Harness",
+        "Loop"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb6qwt",
+      "title": "Strongly Language-Centric Causal World Models",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41447v1",
+      "date": "2026-12-24",
+      "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a …",
+      "tldr": "World models predict how a scene progresses given actions, instructions, or goals. Much of…",
+      "maturity": "proposed",
+      "tags": [
+        "世界模型"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb63xa",
+      "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41437v1",
+      "date": "2026-12-24",
+      "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator…",
+      "tldr": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn mani…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "多模态"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb62fw",
+      "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41435v1",
+      "date": "2026-12-24",
+      "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can …",
+      "tldr": "Hard research problems are solved over the long term. A question is posed, partial results…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "Multi-Agent"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb607t",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41432v1",
+      "date": "2026-12-24",
+      "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped tran…",
+      "tldr": "Large language models (LLMs) can explain an algorithm far better than they can execute it…",
+      "maturity": "proposed",
+      "tags": [
+        "Loop",
+        "推理"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb5if5",
+      "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41429v1",
+      "date": "2026-12-24",
+      "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it changes the outcome. Ge…",
+      "tldr": "Recent decision models, or System One models, are LLMs trained to judge, which return each…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb5hog",
+      "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41428v1",
+      "date": "2026-12-24",
+      "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection to diagnose failures…",
+      "tldr": "Large language models are highly sensitive to prompt design, motivating reflective optimiz…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.783Z"
+    },
+    {
+      "id": "1tb5dyz",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41423v1",
+      "date": "2026-12-24",
+      "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about atypical patients could…",
+      "tldr": "Every year, physicians publish thousands of case reports documenting clinical anomalies th…",
+      "maturity": "proposed",
+      "tags": [
+        "评测"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tb47pe",
+      "title": "Finite Groups have no Nontrivial Periodic Automorphism Towers",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41408v1",
+      "date": "2026-12-24",
+      "summary": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the …",
+      "tldr": "We show that, up to isomorphism, the automorphism tower $\\mathrm{Aut}^n(G)$ of a finite gr…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tb4680",
+      "title": "Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41406v1",
+      "date": "2026-12-24",
+      "summary": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An unsuitable record can make an agent fail tasks it would solve alone. For agents with memory, known guarantees hold in expectation …",
+      "tldr": "Large language model (LLM) coding agents retrieve records of earlier issues as memory. An…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1taq593",
+      "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41397v1",
+      "date": "2026-12-24",
+      "summary": "A pluggable LLM agent harness extends its capabilities with third-party components from different carriers, namely skills, memory, and MCP tools. Prior work has proposed defenses for such components, but most apply to a …",
+      "tldr": "A pluggable LLM agent harness extends its capabilities with third-party components from di…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "Harness",
+        "MCP",
+        "Skill"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1taq1jm",
+      "title": "Waterproof River: An AI Tutor for Waterproof",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41392v1",
+      "date": "2026-12-24",
+      "summary": "We introduce Waterproof River: An LLM-based tutor that augments the educational software Waterproof. In Waterproof, students can write proofs in controlled natural language. Waterproof River gives additional support with…",
+      "tldr": "We introduce Waterproof River: An LLM-based tutor that augments the educational software W…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1taq0sx",
+      "title": "CoreCalc: A Core Sequent Calculus Tool",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41391v1",
+      "date": "2026-12-24",
+      "summary": "We present a tool for teaching classical propositional logic using the sequent calculus. The tool is a concise formalization in the Isabelle proof assistant. The formalization shows that the proof system is sound and com…",
+      "tldr": "We present a tool for teaching classical propositional logic using the sequent calculus. T…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tao917",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41368v1",
+      "date": "2026-12-24",
+      "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We ad…",
+      "tldr": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends dec…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent",
+        "Harness"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tamw3d",
+      "title": "DemenCare: Caregiver-Centric Metrics and Pilot Evaluation for Informal Dementia Caregiver Support",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41344v1",
+      "date": "2026-12-24",
+      "summary": "Informal caregivers of persons with Alzheimer's disease and related dementias often need timely, practical, and emotionally supportive guidance, yet existing large language model (LLM) evaluations for healthcare primaril…",
+      "tldr": "Informal caregivers of persons with Alzheimer's disease and related dementias often need t…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tamc2m",
+      "title": "CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41338v1",
+      "date": "2026-12-24",
+      "summary": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text generation through iterative denoising. At inference time, a sampler turns the model's predictions into text, typically by simulati…",
+      "tldr": "Continuous diffusion language models (CDLMs) offer a promising approach to parallel text g…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tam93u",
+      "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41334v1",
+      "date": "2026-12-24",
+      "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across softwar…",
+      "tldr": "Moving large language models between existing GPU and NPU stacks can change their predicti…",
+      "maturity": "proposed",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
+    },
+    {
+      "id": "1tam7mg",
+      "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+      "source": "arXiv AI",
+      "url": "https://arxiv.org/abs/2612.41332v1",
+      "date": "2026-12-24",
+      "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows tradition…",
+      "tldr": "Multimodal large language models are increasingly deployed as agents for professional work…",
+      "maturity": "proposed",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-25T15:27:48.784Z"
     },
     {
       "id": "11u83qg",
@@ -4850,133 +5139,6 @@
       "addedAt": "2026-12-11T01:03:23.876Z"
     },
     {
-      "id": "n63q5x",
-      "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15402v1",
-      "date": "2026-12-09",
-      "summary": "Cross-lingual representation alignment aims to improve large language model (LLM) performance in low-resource languages by encoding semantically equivalent inputs similarly across languages. This approach is motivated by…",
-      "tldr": "Cross-lingual representation alignment aims to improve large language model (LLM) performa…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5prf3",
-      "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15396v1",
-      "date": "2026-12-09",
-      "summary": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in English, regardless of the user's language, leaving non-English speakers unable to follow or audit the model's thinking. We present,…",
-      "tldr": "Chain-of-thought (CoT) reasoning in large language models is overwhelmingly produced in En…",
-      "maturity": "proposed",
-      "tags": [
-        "推理"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5pqoe",
-      "title": "Coding Agents Can Hide and Restore Facts in Model Weights",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15395v1",
-      "date": "2026-12-09",
-      "summary": "Coding agents can now edit a language model's weights directly. We show that one such agent can hide facts in a small fine-tuned model without any gradient training, and that a second agent, given only the edited weights…",
-      "tldr": "Coding agents can now edit a language model's weights directly. We show that one such agen…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5pnpm",
-      "title": "Metric-Based Few-Shot Learning with Stochastic-Lyapunov Regularization",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15391v1",
-      "date": "2026-12-09",
-      "summary": "Prototypical networks classify a query by its distance to class prototypes, the mean embeddings of a few support examples. Because the embedding is updated after every training episode, each prototype traces a trajectory…",
-      "tldr": "Prototypical networks classify a query by its distance to class prototypes, the mean embed…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5p5wy",
-      "title": "cognition: Neurosymbolic Foundation for Trustworthy Autonomous Agents",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15388v1",
-      "date": "2026-12-09",
-      "summary": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction, yet they remain unreliable on tasks that require multi-step reasoning under strict rules: accuracy degrades as complexity grows,…",
-      "tldr": "Large language models (LLMs) have enabled agents to handle complex, real-world interaction…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent",
-        "推理"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5p2y6",
-      "title": "How Trustworthy Are Partial Spoof Detectors? A Cross-Domain Operational Audit for Speaker Recognition",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15384v1",
-      "date": "2026-12-09",
-      "summary": "Partial spoof detection is harder than full-utterance detection because only a small part of the signal is manipulated. At the same time, the rest stays bonafide, so a detector needs to decide both whether an utterance i…",
-      "tldr": "Partial spoof detection is harder than full-utterance detection because only a small part…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5ojo4",
-      "title": "FR-FP4: Designing a Fault-Resilient FP4 Quantization for LLMs",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15379v1",
-      "date": "2026-12-09",
-      "summary": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications places stringent demands on memory efficiency, energy consumption, and reliability. Low-precision quantization, particularly 4-bit floa…",
-      "tldr": "The rapid deployment of Large Language Models (LLMs) in safety-critical applications place…",
-      "maturity": "proposed",
-      "tags": [
-        "安全"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5nwol",
-      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15369v1",
-      "date": "2026-12-09",
-      "summary": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-improvement: a group of large language model (LLM) agents is trained on its own verified discussions, generation after generation, a…",
-      "tldr": "Recursive collective intelligence (RCI) is the collective counterpart of recursive self-im…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n5nvxw",
-      "title": "HyperLean: Learning to Extract and Compose from Multi-Corpus Lean 4 Proof Hypergraphs",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15368v1",
-      "date": "2026-12-09",
-      "summary": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anthropic, and Teorth move neural theorem proving beyond self-contained competition problems, yet raw repositories remain unstratified…",
-      "tldr": "Newly open-sourced research-level Lean 4 formalizations from Google DeepMind, OpenAI, Anth…",
-      "maturity": "proposed",
-      "tags": [
-        "Graph"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
       "id": "1psw18e",
       "title": "Nano Banana 3 brings precise creative control to your images",
       "source": "Google DeepMind",
@@ -5045,162 +5207,6 @@
         "前沿"
       ],
       "addedAt": "2026-12-08T20:01:30.650Z"
-    },
-    {
-      "id": "1lr0qr1",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "date": "2026-12-08",
-      "summary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "tldr": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step edi…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:41.744Z"
-    },
-    {
-      "id": "18u28o6",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "date": "2026-12-08",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "tldr": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini i…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:41.744Z"
-    },
-    {
-      "id": "16apxhk",
-      "title": "Post-quantum SSH on the Hub",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "date": "2026-12-08",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:42.065Z"
-    },
-    {
-      "id": "pywggv",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "source": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "date": "2026-12-08",
-      "summary": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pricing More Website",
-      "tldr": "Search models, datasets, users... Ctrl K Models Datasets Spaces Buckets Docs Enterprise Pr…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:31.232Z"
-    },
-    {
-      "id": "1g47f4",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "source": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "date": "2026-12-08",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">Why OpenAIProductsSolutionsR…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:14.931Z"
-    },
-    {
-      "id": "1k21uzy",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "date": "2026-12-08",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-08T20:00:15.522Z"
-    },
-    {
-      "id": "1j3p67g",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "source": "OpenAI",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "date": "2026-12-08",
-      "summary": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current=page])>li:not(:hover)>:not([aria-current=page],:focus-visible)]:text-primary-60\">ResearchProductsBusinessDeve…",
-      "tldr": "li:hover)>li:not(:hover)>*]:text-primary-60 not-has-aria-expanded:[&:has(>li>[aria-current…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:10.697Z"
-    },
-    {
-      "id": "m997xv",
-      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13684v1",
-      "date": "2026-12-08",
-      "summary": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken fro…",
-      "tldr": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing th…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent",
-        "Harness"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m98nx4",
-      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13678v1",
-      "date": "2026-12-08",
-      "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time …",
-      "tldr": "Precise spatiotemporal control is essential for creative video generation, yet text and im…",
-      "maturity": "proposed",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m98lp1",
-      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13675v1",
-      "date": "2026-12-08",
-      "summary": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Au…",
-      "tldr": "As agents built on foundation models take on complex interactive tasks, getting more super…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent",
-        "多模态"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
-    },
-    {
-      "id": "m98k7n",
-      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.13673v1",
-      "date": "2026-12-08",
-      "summary": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether …",
-      "tldr": "AI systems increasingly act as social actors in people's decisions: they persuade, negotia…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-12-09T23:04:34.411Z"
     },
     {
       "id": "1cu9fqa",
