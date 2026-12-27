@@ -1,9 +1,24 @@
 {
-  "updatedAt": "2026-12-27T10:49:12.698Z",
-  "version": 105,
+  "updatedAt": "2026-12-27T15:04:04.942Z",
+  "version": 106,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
+    {
+      "id": "90gud9",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "date": "2026-12-27",
+      "summary": ".g-blue { fill: var(--g-logo-blue); } .g-red { fill: var(--g-logo-red); } .g-yellow { fill: var(--g-logo-yellow); } .g-green { fill: var(--g-logo-green); } Explore our next generation AI systems Explo…",
+      "cover": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "tldr": ".g-blue { fill: var(--g-logo-blue); } .g-red { fill: var(--g-logo-red); } .g-yellow { fill…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-27T15:02:52.666Z"
+    },
     {
       "id": "sxt8ot",
       "title": "DeepSeek API Upgrade",
@@ -5414,21 +5429,6 @@
         "Skill"
       ],
       "addedAt": "2026-11-25T18:24:34.923Z"
-    },
-    {
-      "id": "hh6mb7",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "date": "2026-11-23",
-      "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-      "cover": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo",
-      "tldr": "Using agent teams and formal verification to improve quantum algorithms for fusion and che…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-11-23T19:48:45.438Z"
     },
     {
       "id": "1glldhf",
