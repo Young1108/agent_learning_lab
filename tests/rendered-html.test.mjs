@@ -41,7 +41,7 @@ test("server-renders the AI Learning Lab product surface", async () => {
   assert.match(html, /A2A/);
   assert.match(html, /knowledge_chat/);
   assert.match(html, /一个标准 Skill 真正必需的只有/);
-  assert.match(html, /判断手感/);
+  assert.match(html, /<h2>场景诊断：工程实践与信号定位<\/h2>/);
   assert.match(html, /start-card/);
   assert.match(html, /今日路径/);
   assert.match(html, /context-card/);
