@@ -514,27 +514,6 @@ function useStagger(count: number, step = 80) {
 
 /* ---------------- 通用组件 ---------------- */
 
-function ProgressRing({ value }: { value: number }) {
-  const r = 24;
-  const c = 2 * Math.PI * r;
-  return (
-    <svg viewBox="0 0 56 56" className="ring" aria-hidden="true">
-      <circle className="ring-bg" cx="28" cy="28" r={r} />
-      <circle
-        className="ring-fg"
-        cx="28"
-        cy="28"
-        r={r}
-        strokeDasharray={c}
-        strokeDashoffset={c * (1 - value / 100)}
-      />
-      <text className="ring-text" x="28" y="32" textAnchor="middle">
-        {value}%
-      </text>
-    </svg>
-  );
-}
-
 function Toggle({
   checked,
   label,
