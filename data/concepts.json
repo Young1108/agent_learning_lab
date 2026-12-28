@@ -1,9 +1,37 @@
 {
-  "updatedAt": "2026-12-28T12:24:40.119Z",
-  "version": 106,
+  "updatedAt": "2026-12-28T18:33:46.341Z",
+  "version": 107,
   "sourceCount": 14,
   "conceptCount": 400,
   "concepts": [
+    {
+      "id": "nwa9aq",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "date": "2026-12-28",
+      "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "tldr": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-28T18:31:38.700Z"
+    },
+    {
+      "id": "1hflrsg",
+      "title": "Astryx: Building a Design System With the Community",
+      "source": "Meta",
+      "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "date": "2026-12-28",
+      "summary": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces cr…",
+      "tldr": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons le…",
+      "maturity": "emerging",
+      "tags": [
+        "前沿"
+      ],
+      "addedAt": "2026-12-28T18:31:43.776Z"
+    },
     {
       "id": "sxt8ot",
       "title": "DeepSeek API Upgrade",
@@ -4859,20 +4887,6 @@
       "addedAt": "2026-12-12T01:08:56.186Z"
     },
     {
-      "id": "1uadix7",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "source": "Google AI Blog",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "date": "2026-12-09",
-      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "tldr": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, Ope…",
-      "maturity": "emerging",
-      "tags": [
-        "Agent"
-      ],
-      "addedAt": "2026-12-09T23:04:30.032Z"
-    },
-    {
       "id": "loara4",
       "title": "Battery Life Engineering for AI Glasses",
       "source": "Meta",
@@ -4899,6 +4913,20 @@
         "前沿"
       ],
       "addedAt": "2026-12-09T23:05:26.610Z"
+    },
+    {
+      "id": "1uadix7",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "source": "Google AI Blog",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "date": "2026-12-09",
+      "summary": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "tldr": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, Ope…",
+      "maturity": "emerging",
+      "tags": [
+        "Agent"
+      ],
+      "addedAt": "2026-12-09T23:04:30.032Z"
     },
     {
       "id": "vfjmuh",
@@ -5136,20 +5164,6 @@
       "maturity": "proposed",
       "tags": [
         "前沿"
-      ],
-      "addedAt": "2026-12-11T01:03:23.876Z"
-    },
-    {
-      "id": "n64cer",
-      "title": "From Predicting to Deciding:A Causal Agentic Framework for Conversational Intervention Analysis in Retail",
-      "source": "arXiv AI",
-      "url": "https://arxiv.org/abs/2612.15411v1",
-      "date": "2026-12-09",
-      "summary": "Large language model (LLM) agents are increasingly used as natural-language interfaces to business data, but the analytics they call are usually predictive rather than interventional. Business questions such as \"which le…",
-      "tldr": "Large language model (LLM) agents are increasingly used as natural-language interfaces to…",
-      "maturity": "proposed",
-      "tags": [
-        "Agent"
       ],
       "addedAt": "2026-12-11T01:03:23.876Z"
     },
@@ -5485,20 +5499,6 @@
         "前沿"
       ],
       "addedAt": "2026-11-12T16:33:33.153Z"
-    },
-    {
-      "id": "1lbxceb",
-      "title": "Your Algorithm: Giving People More Ways to Personalize Facebook Recommendations",
-      "source": "Meta",
-      "url": "https://engineering.fb.com/2026/11/10/ml-applications/your-algorithm-giving-people-more-ways-to-personalize-facebook-recommendations/",
-      "date": "2026-11-10",
-      "summary": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more transparent and steerable, with a single editable view of the interests that shape Feed and Reels. We’re sharing how Your algorithm t…",
-      "tldr": "Your algorithm is a suite of AI-powered tools that makes Facebook recommendations more tra…",
-      "maturity": "emerging",
-      "tags": [
-        "前沿"
-      ],
-      "addedAt": "2026-11-11T15:50:32.914Z"
     },
     {
       "id": "xdcffj",
